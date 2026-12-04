@@ -2,17 +2,9 @@ body {
   background-image: url("/assets/bg/soday_pin_oc.png");
 }
 
-button {
-  background-color: #3535dd;
-  color: #ffffff;
-  border-color: #44dd;
-}
-
-button:hover {
-  background-color: #2525cc;
-}
-
-#boxy, #topbar {
-  background-color: #3535ee;
-  border: 10px solid #0000bb;
+:root {
+  --bgcol1: var(--char-bgcol1);
+  --bgcol2: var(--char-bgcol2);
+  --btncol-brd: var(--char-btncol-brd);
+  --btncol-hvr: var(--char-btncol-hvr)
 }

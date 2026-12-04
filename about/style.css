@@ -1,18 +1,10 @@
 body {
-  background-image: url("/assets/bg/soday_index.png");
+  background-image: url("/assets/bg/soday_about.png");
 }
 
-button {
-  background-color: #ff3566;
-  color: #ffffff;
-  border-color: #ff5588;
-}
-
-button:hover {
-  background-color: #ee3366;
-}
-
-#boxy, #topbar {
-  background-color: #ff3566;
-  border: 10px solid #cc0030;
+:root {
+  --bgcol1: var(--about-bgcol1);
+  --bgcol2: var(--about-bgcol2);
+  --btncol-brd: var(--about-btncol-brd);
+  --btncol-hvr: var(--about-btncol-hvr)
 }

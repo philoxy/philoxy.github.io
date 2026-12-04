@@ -13,152 +13,72 @@
   <body>
 
     <div id="topbar">
-      <a href="/">
-        <button><h4>Back to Home</h4><img src="/assets/icons/icon_home.png" class="icon"></button>
-      </a>
-      <a href="#0">
-        <button><h4>Back to Top</h4><img src="/assets/icons/icon_arrowup.png" class="icon"></button>
-      </a>
+      <div style="display: flex; justify-content: space-around; align-items: center; margin-top: 10px; margin-bottom: 10px">
+        <div>
+          <a href="/">
+          <img src="/assets/icons/icon_logo2.png" class="logo">
+          </a>
+        </div>
+        <div>
+          <img src="/assets/icons/icon_arrowup.png" class="sideIcon"></a>
+          <a href="#"><h4>Back to Top</h4></a>
+        </div>
+        <div class="vl" style="height: 40px;"></div>
+        <div>
+          <img src="/assets/icons/icon_projects.png" class="sideIcon"></a>
+          <a href="/programmer"><h4>My Projects</h4></a>
+        </div>
+        <div>
+          <img src="/assets/icons/icon_blog.png" class="sideIcon"></a>
+          <a href="/blog"><h4>My Blog</h4></a>
+        </div>
+        <div>
+          <img src="/assets/icons/icon_music.png" class="sideIcon"></a>
+          <a href="/songoftheday" style="margin-right: 5px" target="_blank" rel="noopener noreferrer"><h4>Song of the Day</h4></a>
+        </div>
+      </div>
     </div>
 
-  <br id="0">
+  <br id="">
 
     <div id="boxy">
 
       <div class="paragraph">
         <h1>My Servers!!!</h1>
-        <h2>This page shows all the games ive hosted servers for<br>it shows which servers are online. (i manually update them because i dont want to learn js)</h2>
+        <h2>Occasionally, I like to host servers for games. This page shows which of them I'm currently hosting!</h2>
+        <h4>(this page is manually updated, because i haven't gotten around to learning js)</h4>
 
         <br>
 
-        <h3>i also have like a minecraft server but thats private because <a href="/assets/screenshots/puffco.png">someone</a> ruined it</h3>
+        <h3>i also had a minecraft server but thats private because <a href="/assets/screenshots/puffco.png" class="hiddenLink">someone</a> ruined it</h3>
       </div>
 
       <br>
 
+      <h3>all servers will be hosted on philooxy.ddns.net!</h3>
+
       <h1>Online Servers</h1>
 
-      <h3><ul style="list-style-position: inside; padding: 0;">
-        <li>none fJSDKdfsjk</li>
+      <h3><ul>
+        <li>none... :(</li>
       </ul></h3>
 
       <hr style="width: 70%">
 
-      <div>
+      <h2>Server Ports</h2>
 
-        <h2>Luanti/VoxeLibre</h2>
-
-        <hr>
-
-        <div class="buttons">
-
-          <a href="https://luanti.org" target="_blank" rel="noopener noreferrer">
-            <button><h4>Luanti Website</h4></button>
-          </a>
-
-          <a href="https://content.luanti.org/packages/wuzzy/mineclone2/" target="_blank" rel="noopener noreferrer">
-            <button><h4>VoxeLibre (Luanti addon)</h4></button>
-          </a>
-
-        </div>
-
-        <br>
-
-        <div class="paragraph">
-
-          <h3>A minecraft clone but its open source so its automatically good</h3>
-
-        </div>
-
-        <br>
-
-        <h2>Server IP</h2>
-
-        <h3>I forgot :catstaring:</h3>
-
-        <hr>
-
-        <h2>SRB2</h2>
-
-        <hr>
-
-        <div class="buttons">
-
-          <a href="https://www.srb2.org/" target="_blank" rel="noopener noreferrer">
-            <button><h4>SRB2 Website</h4></button>
-          </a>
-
-        </div>
-
-        <br>
-
-        <div class="paragraph">
-
-          <h3>3d sonic game</h3>
-
-        </div>
-
-        <br>
-
-        <h2>Server IP</h2>
-
-        <h3>99.240.174.184:5029</h3>
-
-        <hr>
-
-        <h2>SuperTuxKart</h2>
-
-        <hr>
-
-        <div class="buttons">
-
-          <a href="https://www.supertuxkart.net/" target="_blank" rel="noopener noreferrer">
-            <button><h4>STK Website</h4></button>
-          </a>
-
-        </div>
-
-        <br>
-
-        <div class="paragraph">
-
-          <h3>Cool racing game with penguin</h3>
-
-        </div>
-
-        <h2>Server IP</h2>
-
-        <h3>99.240.174.184:2759</h3>
-
-        <hr>
-
-        <h2>Ring Racers</h2>
-
-        <hr>
-
-        <div class="buttons">
-
-          <a href="https://www.kartkrew.org/" target="_blank" rel="noopener noreferrer">
-            <button><h4>Kart Krew Website</h4></button>
-          </a>
-
-        </div>
-
-        <br>
-
-        <div class="paragraph">
-
-          <h3>srb2 but kart 2</h3>
-
-        </div>
-
-        <h2>Server IP</h2>
-
-        <h3>99.240.174.184:5029</h3>
-
-        <hr>
-
-      </div>
+      <h3><ul>
+        <li>
+          <a href="https://luanti.org/" target="_blank" rel="noopener noreferrer">Luanti</a>/<a href="https://content.luanti.org/packages/wuzzy/mineclone2/" target="_blank" rel="noopener noreferrer">VoxeLibre</a>
+          <span style="float: right;">30001</span>
+        </li>
+        <li><a href="https://srb2.org/" target="_blank" rel="noopener noreferrer">SRB2</a>, <a href="https://kartkrew.org/" target="_blank" rel="noopener noreferrer">Ring Racers</a>
+          <span style="float: right;">5029</span>
+        </li>
+        <li><a href="https://supertuxkart.net/" target="_blank" rel="noopener noreferrer">SuperTuxKart</a>
+          <span style="float: right;">2759</span>
+        </li>
+      </ul></h3>
 
     </div>
 

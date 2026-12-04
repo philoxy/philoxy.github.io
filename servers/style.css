@@ -2,17 +2,9 @@ body {
   background-image: url("/assets/bg/soday_server.png");
 }
 
-button {
-  background-color: #35dd35;
-  color: #ffffff;
-  border-color: #66ff66;
-}
-
-button:hover {
-  background-color: #25cc25;
-}
-
-#boxy, #topbar {
-  background-color: #35ee35;
-  border: 10px solid #00bb00;
+:root {
+  --bgcol1: var(--serv-bgcol1);
+  --bgcol2: var(--serv-bgcol2);
+  --btncol-brd: var(--serv-btncol-brd);
+  --btncol-hvr: var(--serv-btncol-hvr)
 }

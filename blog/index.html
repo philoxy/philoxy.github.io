@@ -13,21 +13,43 @@
   <body>
 
     <div id="topbar">
-      <a href="/"><button><h4>Back to Home</h4><img src="/assets/icons/icon_home.png" class="icon"></button></a>
-      <a href="#0"><button><h4>Back to Top</h4><img src="/assets/icons/icon_arrowup.png" class="icon"></button></a>
+      <div style="display: flex; justify-content: space-around; align-items: center; margin-top: 10px; margin-bottom: 10px; flex-grow: 5;">
+        <div>
+          <a href="/">
+          <img src="/assets/icons/icon_logo2.png" class="logo">
+          </a>
+        </div>
+        <div class="vl mobileShow" style="height: 40px;"></div>
+        <div>
+          <img src="/assets/icons/icon_arrowup.png" class="sideIcon"></a>
+          <a href="#"><h4>Back to Top</h4></a>
+        </div>
+        <div class="vl mobileHide" style="height: 40px;"></div>
+        <div class="mobileHide">
+          <img src="/assets/icons/icon_projects.png" class="sideIcon"></a>
+          <a href="/programmer"><h4>My Projects</h4></a>
+        </div>
+        <div class="mobileHide">
+          <img src="/assets/icons/icon_blog.png" class="sideIcon"></a>
+          <a href="/blog"><h4>My Blog</h4></a>
+        </div>
+        <div class="mobileHide">
+          <img src="/assets/icons/icon_music.png" class="sideIcon"></a>
+          <a href="/songoftheday" style="margin-right: 5px" target="_blank" rel="noopener noreferrer"><h4>Song of the Day</h4></a>
+        </div>
+      </div>
     </div>
 
-  <br id="0">
+  <br id="">
 
     <div id="boxy">
 
       <h1>My blog!!</h1>
-      <h2>where i tell you useless things that no one even reads</h2>
-      <h5>the time i give is est (eastern standard time)</h5>
+      <h2>where i tell you things about my life i guess</h2>
 
       <hr>
 
-      <h2><ol style="list-style-position: inside; padding: 0;">
+      <h2><ol>
         <li><a href="#1">the blog exists now</a></li>
         <li><a href="#2">update</a></li>
         <li><a href="#3">color scheme</a></li>
@@ -45,11 +67,13 @@
         <li><a href="#15">game status three & knuckles</a></li>
         <li><a href="#16">MAZETEST2 update</a></li>
         <li><a href="#17">Update after like 2 months</a></li>
+        <li><a href="#18">bi-montly website update</a></li>
       </ol></h2>
 
       <hr>
 
-      <div id="1">
+      <hr class="goto" id="1">
+      <div>
           <h1>the blog exists now</h1>
           <h5>14th Apr 2026</h5>
           <h3>i finally made a blog post WOW!!!!
@@ -60,7 +84,8 @@
 
       <hr>
 
-      <div id="2">
+      <hr class="goto" id="2">
+      <div>
           <h1>update</h1>
           <h5>14th Apr 2026</h5>
           <h3>the about page exists now!! yay!!!
@@ -72,7 +97,8 @@
 
       <hr>
 
-      <div id="3">
+      <hr class="goto" id="3">
+      <div>
           <h1>color scheme</h1>
           <h5>14th Apr 2026</h5>
           <h3>the color scheme for this page kinda sucks... im gonna change it later when i find a good color
@@ -82,7 +108,8 @@
 
       <hr>
 
-      <div id="4">
+      <hr class="goto" id="4">
+      <div>
           <h1>new page</h1>
           <h5>15th Apr 2026</h5>
           <h3>the new page exists now!!! its the about page where you can learn about the website and stuff</h3>
@@ -91,7 +118,8 @@
 
       <hr>
 
-      <div id="5">
+      <hr class="goto" id="5">
+      <div>
           <h1>update pushed back</h1>
           <h5>17th Apr 2026 9:16 AM</h5>
           <h3>i got lazy and didnt push the new update... but now i have!!! yaya</h3>
@@ -99,7 +127,8 @@
 
       <hr>
 
-      <div id="6">
+      <hr class="goto" id="6">
+      <div>
           <h1>Bennis</h1>
           <h5>17th Apr 2026 9:17 AM</h5>
           <h3>Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis </h3>
@@ -107,7 +136,8 @@
 
       <hr>
 
-      <div id="7">
+      <hr class="goto" id="7">
+      <div>
           <h1>where did you go (jellycar 2)</h1>
           <h5>19th Apr 2026 8:55 PM</h5>
           <h3>wowow new typeface!!!
@@ -123,7 +153,8 @@
 
       <hr>
 
-      <div id="8">
+      <hr class="goto" id="8">
+      <div>
         <h1>servers are down</h1>
         <h5>14th Apr 2026</h5>
         <h3>most of the servers are down right now because apparently my servers used
@@ -137,7 +168,8 @@
 
       <hr>
 
-      <div id="9">
+      <hr class="goto" id="9">
+      <div>
         <h1>Minecrap</h1>
         <h5>5th May 2026 2:52 PM</h5>
         <h3>I love building bricks in Minecrap
@@ -154,6 +186,7 @@
 
       <hr>
 
+      <hr class="goto" id="10">
       <div id="10">
         <h1>open source</h1>
         <h5>7th May 2026 2:59 PM</h5>
@@ -181,7 +214,8 @@
 
       <hr>
 
-      <div id="11">
+      <hr class="goto" id="11">
+      <div>
         <h1>DeltaruneDeltarune</h1>
         <h5>17th May 2026 10:21 PM</h5>
         <h3>i recently beat deltarune chapters 3 and 4 again and now im obsessed with deltarune asdfasdfasdf
@@ -204,7 +238,8 @@
 
       <hr>
 
-      <div id="12">
+      <hr class="goto" id="12">
+      <div>
         <h1>game status</h1>
         <h5>24th May 2026</h5>
         <h3>youre all probably wondering how the games going!!!
@@ -227,7 +262,8 @@
 
       <hr>
 
-      <div id="13">
+      <hr class="goto" id="13">
+      <div>
         <h1>game status two</h1>
         <h5>26th May 2026 11:30 AM</h5>
         <h3>yay i remembered to include the time this time (no one cares)
@@ -245,7 +281,8 @@
 
       <hr>
 
-      <div id="14">
+      <hr class="goto" id="14">
+      <div>
         <h1>birtday</h1>
         <h5>1st Jun 2026 2:54 PM</h5>
         <h3>oh mah gah its my BIRTHDAY TDOAY YAYAYAYA ASDHFLJHASDFKJASDFKJ
@@ -262,7 +299,8 @@
 
       <hr>
 
-      <div id="15">
+      <hr class="goto" id="15">
+      <div>
         <h1>game status three & knuckles</h1>
         <h5>4th Jun 2026 1:23 PM</h5>
         <h3>hi hello
@@ -285,7 +323,8 @@
 
       <hr>
 
-      <div id="16">
+      <hr class="goto" id="16">
+      <div>
           <h1>MAZETEST2 update</h1>
           <h5>3rd Aug 2026 6:36PM</h5>
           <h3>wow its been a while since ive touched this website
@@ -305,7 +344,8 @@
 
       <hr>
 
-      <div id="17">
+      <hr class="goto" id="17">
+      <div>
         <h1>Update after like 2 months</h1>
         <h5>27th Sep 2026 5:21 PM</h5>
         <h3>Hi guys back after 3 bajillion years again
@@ -316,6 +356,34 @@
         <br>and currently im working on a 3D chess game so yeah
         <br>Anyways i hope i dont forget about this site for another 3 months
         <br>see ya
+        </h3>
+      </div>
+
+      <hr>
+
+      <hr class="goto" id="">
+      <div>
+        <h1>bi-monthly website update</h1>
+        <h5>3rd Dec 2026 12:25 PM</h5>
+        <h3>Hey guys im back
+        <br>ive been mostly just gaming as well as working on my new game
+        <br>the new game is Attempt 2 (i might change the name later or something)
+        <br>its just a basic platformer but ive always wanted to make one so
+        <br>
+        <br>i recently found out about Uncanny Cat Golf and it's
+        </h3>
+        <img src="/assets/blog/peak.gif" style="border: none;">
+        <h3>also the music is really good so i used one of the songs as the song of the day!!
+        <br>you can find the ost <a href="https://sh2k.bandcamp.com/album/uncanny-cat-golf-original-soundtrack" target="_blank" rel="noopener noreferrer">here</a>!!
+        <br>oh also you can get the game <a href="https://slappyhappy2000.itch.io/uncanny-cat-golf" target="_blank" rel="noopener noreferrer">here</a>
+        <br>
+        <br>after im finished with this website update ill probably go back to working on attempt 2
+        <br>
+        <br>
+        <details>
+          <summary>3D CHESS GAME UPDATE???</summary>
+            <h5>i gave up</h5>
+          </details>
         </h3>
       </div>
 

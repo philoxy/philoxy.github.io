@@ -2,30 +2,9 @@ body {
   background-image: url("/assets/bg/soday_programmer.png");
 }
 
-button {
-  background-color: #ff8c00;
-  color: #ffffff;
-  border-color: #ff9c00;
-}
-
-button:hover {
-  background-color: #dd6c00;
-}
-
-#boxy, #topbar {
-  background-color: #ff8c00;
-  border: 10px solid #cc4c00;
-}
-
-img {
-  border: solid;
-  border-color: #cc4c00;
-  border-width: 5px;
-}
-
-.screenshot {
-  display: inline-block;
-  vertical-align: top;
-  text-align: center;
-  width: 300px;
+:root {
+  --bgcol1: var(--proj-bgcol1);
+  --bgcol2: var(--proj-bgcol2);
+  --btncol-brd: var(--proj-btncol-brd);
+  --btncol-hvr: var(--proj-btncol-hvr)
 }

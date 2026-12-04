@@ -1,3 +1,61 @@
+
+/* and this one is sorted by rainbow. for some reason*/
+:root {
+  --txtcol: #ffffff;
+
+  --index-bgcol1: #ff4545;
+  --index-bgcol2: #cc0505;
+  --index-btncol-brd: #ff6666;
+  --index-btncol-hvr: #dd3535;
+
+  --about-bgcol1: #ff3566;
+  --about-bgcol2: #cc0030;
+  --about-btncol-brd: #ff3566;
+  --about-btncol-hvr: #ee3366;
+
+  --proj-bgcol1: #ff8c00;
+  --proj-bgcol2: #cc4c00;
+  --proj-btncol-brd: #ff9c00;
+  --proj-btncol-hvr: #dd6c00;
+
+  --serv-bgcol1: #35ee35;
+  --serv-bgcol2: #00bb00;
+  --serv-btncol-brd: #66ff66;
+  --serv-btncol-hvr: #25cc25;
+
+  --blog-bgcol1: #66ff99;
+  --blog-bgcol2: #33cc66;
+  --blog-btncol-brd: #aaffdd;
+  --blog-btncol-hvr: #55ee88;
+
+  --sasq-bgcol1: #00eedd;
+  --sasq-bgcol2: #00ccbb;
+  --sasq-btncol-brd: #00ffee;
+  --sasq-btncol-hvr: #00ccbb;
+
+  --chlog-bgcol1: #3377bb;
+  --chlog-bgcol2: #114488;
+  --chlog-btncol-brd: #5599dd;
+  --chlog-btncol-hvr: #1166aa;
+
+  --char-bgcol1: #3535ee;
+  --char-bgcol2: #0000bb;
+  --char-btncol-brd: #0044dd;
+  --char-btncol-hvr: #2525cc;
+
+  --mus-bgcol1: #dd25dd;
+  --mus-bgcol2: #aa00aa;
+  --mus-btncol-brd: #ee35ee;
+  --mus-btncol-hvr: #cc15cc;
+
+  --art-bgcol1: #ff00ac;
+  --art-bgcol2: #d0008c;
+}
+
+:root {
+  --transition-duration: 0.2s;
+}
+
 @font-face {
   font-family: "Ubuntu Regular";
   src: url("/assets/Ubuntu.ttf");
@@ -9,7 +67,7 @@ body {
   background-size: 10%;
 }
 
-html, a, button, body {
+html, a, button, body, head {
   cursor: url("/assets/cursor.png"), default;
 }
 
@@ -19,50 +77,73 @@ html {
 }
 
 hr {
-  border-color: #ffffff;
+  border-color: var(--txtcol);
   width: 60%;
 }
 
-a {
-  transition-duration: 0.4s;
-  text-decoration: underline;
-  color: #ffffff;
+h1, h2, h3, h4, h5 {
+  text-shadow: 2px 2px 2px #000000;
+  color: var(--txtcol);
 }
 
-a:hover {
+h4 {
+  margin: auto;
+  zoom: 100%;
+  display: inline;
+}
+
+a, a > h1, a > h2, a > h3, a > h4, a > h5, a > h6, .hiddenLink {
+  transition-duration: var(--transition-duration);
+  color: var(--txtcol);
+  text-shadow: 2px 2px 2px #000000;
+}
+
+a:hover, a:hover > h1, a:hover > h2, a:hover > h3, a:hover > h4, a:hover > h5, a:hover > h6, .hiddenLink {
   color: #aaaaff;
   text-shadow: 2px 2px 2px #000000;
-}
-
-.hiddenLink {
-  color: #ffffff;
-  text-shadow: 2px 2px 2px #000000;
+  text-decoration: underline;
 }
 
 button {
-  color: #ffffff;
-  transition-duration: 0.4s;
   width: 200px;
   height: 65px;
   border-radius: 6px;
   margin: 5px;
   padding: 0px;
   border-width: 4px;
-  text-decoration: none;
-  text-shadow: none;
+  background-color: var(--bgcol1);
+  border-color: var(--btncol-brd);
+  transition-duration: var(--transition-duration);
+}
+
+button:hover > h4 {
+  text-shadow: 2px 2px 2px #000000;
 }
 
 button:hover {
-  text-shadow: 2px 2px 2px #000000;
+  background-color: var(--btncol-hvr);
 }
 
-h1, h2, h3, h5 {
-  text-shadow: 2px 2px 2px #000000;
-  color: white;
+button > h4 {
+  text-decoration: none;
+  text-shadow: none;
+  color: var(--txtcol);
+  transition-duration: var(--transition-duration);
 }
 
-h4 {
-  margin: auto;
+ul {
+  text-align: left;
+}
+
+ol {
+  list-style-position: inside;
+  padding: 0;
+}
+
+img {
+  width: 50%;
+  border: 5px solid var(--bgcol2);
+  border-radius: 5px;
 }
 
 .divideSection {
@@ -86,14 +167,14 @@ h4 {
   margin-right: auto;
 }
 
-.fade:hover {
-  filter: brightness(70%);
+.fade {
+  transition-duration: var(--transition-duration);
+  color: var(--txtcol);
+  text-shadow: 2px 2px 2px #000000;
 }
 
-.fade {
-  transition-duration: 0.4s;
-  color: #ffffff;
-  text-shadow: 2px 2px 2px #000000;
+.fade:hover {
+  filter: brightness(70%);
 }
 
 .leftSide {
@@ -106,35 +187,30 @@ h4 {
   width: 50%;
 }
 
-#boxy {
-  zoom: 100%;
-  width: 70%;
-  border-radius: 10px;
-  margin: auto;
-  justify-content: center;
-  margin-top: 5%;
+.mobileShow {
+  display: none;
 }
 
-#topbar {
-  z-index: 10;
-  zoom: 100%;
-  border-radius: 10px;
-  margin: auto;
-  position: fixed;
-  display: inline-block;
-  top: -10px;
-  left: 0;
-  right: 0;
-  box-sizing: border-box;
+.mobileAlign {
+  display: flex;
+  align-items: center;
 }
 
-h4 {
-  zoom: 100%;
-  display: inline;
+.hiddenLink {
+  color: var(--txtcol);
+  text-decoration: none;
 }
 
-img {
-  width: 80%;
+.logo {
+  transition-duration: 0.4s;
+  border: none;
+  filter: none;
+  height: 40px;
+  width: 110px;
+}
+
+.logo:hover {
+  filter: brightness(80%);
 }
 
 .icon {
@@ -144,28 +220,66 @@ img {
   border: none;
 }
 
-@media (max-width: 840px) {
-  #boxy {
-    zoom: 100%;
-    width: 90%;
-    margin: auto;
-    margin-top: 80px;
-  }
+.sideIcon {
+  width: 16px;
+  display: inline;
+  margin: auto;
+  border: none;
+  margin-right: 5px;
+}
 
+.vl {
+  border: 1px solid white; 
+}
+
+.goto {
+  visibility: hidden;
+  top: -80px;
+  position: relative;
+}
+
+#boxy {
+  zoom: 100%;
+  width: 70%;
+  border-radius: 10px;
+  margin: auto;
+  justify-content: center;
+  margin-top: 80px;
+  border: 10px solid var(--bgcol2);
+  background-color: var(--bgcol1);
+}
+
+#topbar {
+  z-index: 10;
+  zoom: 100%;
+  border-radius: 10px;
+  margin: 20px;
+  top: -10px;
+  left: 0;
+  right: 0;
+  box-sizing: border-box;
+  border: 10px solid var(--bgcol2);
+  background-color: var(--bgcol1);
+  position: fixed;
+}
+
+@media (max-width: 840px) {
   body {
     background-size: 10%;
+    background-image: none;
+    background-color: var(--bgcol1);
   }
 
   h4 {
     zoom: 100%;
   }
 
-  .paragraph {
-    width: 90%;
-  }
-
   button {
     width: 80%
+  }
+
+  .paragraph {
+    width: 90%;
   }
 
   .buttons {
@@ -180,16 +294,35 @@ img {
     width: 100%;
   }
 
-  #topbar {
-
-    display: flex;
-    justify-content: space-evenly;
+  .mobileHide {
+    display: none;
   }
+
+  .mobileShow {
+    display: inline;
+  }
+
+  #topbar {
+    display: flex;
+    justify-content: space-between;
+  }
+
   #topbar a {
     flex: 1;
   }
+
   #topbar button {
     margin-bottom: 10px;
     margin-top: 10px;
   }
+
+  #boxy {
+    zoom: 100%;
+    width: 100%;
+    margin: 0px;
+    margin-top: 80px;
+    border-radius: 0px;
+    border: 0px;
+  }
+
 }

@@ -2,33 +2,11 @@ body {
   background-image: url("/assets/bg/soday_blog.png");
 }
 
-body {
-  background-image: url("/assets/bg/soday_music.png");
-}
-
-button {
-  background-color: #66ff99;
-  color: #ffffff;
-  border-color: #aaffdd;
-}
-
-button:hover {
-  background-color: #55ee88;
-}
-
-#boxy, #topbar {
-  background-color: #66ff99;
-  border: 10px solid #33cc66;
-}
-
-img {
-  width: 30%;
-}
-
-@media (max-width: 840px) {
-  img {
-    width: 90%;
-  }
+:root {
+  --bgcol1: var(--blog-bgcol1);
+  --bgcol2: var(--blog-bgcol2);
+  --btncol-brd: var(--blog-btncol-brd);
+  --btncol-hvr: var(--blog-btncol-hvr)
 }
 
 /*
@@ -36,7 +14,7 @@ unused color schemes (uncomment if you dare)
 
 button {
   background-color: #eeee35;
-  color: #ffffff;
+  color: var(--txtcol);
   border-color: #ffff66;
 }
 
@@ -53,7 +31,7 @@ button:hover {
 
 button {
   background-color: #ceff00;
-  color: #ffffff;
+  color: var(--txtcol);
   border-color: #dfff11;
 }
 
@@ -70,7 +48,7 @@ button:hover {
 
 button {
   background-color: #9bcc00;
-  color: #ffffff;
+  color: var(--txtcol);
   border-color: #ceff33;
 }
 

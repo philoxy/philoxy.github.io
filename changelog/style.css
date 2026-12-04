@@ -1,26 +1,18 @@
 body {
-  background-image: url("/assets/bg/soday_index.png");
+  background-image: url("/assets/bg/soday_logs.png");
 }
 
-button {
-  background-color: #3377bb;
-  color: #ffffff;
-  border-color: #5599dd;
-}
-
-button:hover {
-  background-color: #1166aa;
-}
-
-#boxy, #topbar {
-  background-color: #3377bb;
-  border: 10px solid #114488;
+:root {
+  --bgcol1: var(--chlog-bgcol1);
+  --bgcol2: var(--chlog-bgcol2);
+  --btncol-brd: var(--chlog-btncol-brd);
+  --btncol-hvr: var(--chlog-btncol-hvr)
 }
 
 /*
 button {
   background-color: #ff4545;
-  color: #ffffff;
+  color: var(--txtcol);
   border-color: #ff6666;
 }
 

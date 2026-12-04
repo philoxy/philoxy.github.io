@@ -15,11 +15,34 @@
   <body>
 
     <div id="topbar">
-      <a href="/"><button><h4>Back to Home</h4><img src="/assets/icons/icon_home.png" class="icon"></button></a>
-      <a href="#0"><button><h4>Back to Top</h4><img src="/assets/icons/icon_arrowup.png" class="icon"></button></a>
+      <div style="display: flex; justify-content: space-around; align-items: center; margin-top: 10px; margin-bottom: 10px; flex-grow: 5;">
+        <div>
+          <a href="/">
+          <img src="/assets/icons/icon_logo2.png" class="logo">
+          </a>
+        </div>
+        <div class="vl mobileShow" style="height: 40px;"></div>
+        <div>
+          <img src="/assets/icons/icon_arrowup.png" class="sideIcon"></a>
+          <a href="#"><h4>Back to Top</h4></a>
+        </div>
+        <div class="vl mobileHide" style="height: 40px;"></div>
+        <div class="mobileHide">
+          <img src="/assets/icons/icon_projects.png" class="sideIcon"></a>
+          <a href="/programmer"><h4>My Projects</h4></a>
+        </div>
+        <div class="mobileHide">
+          <img src="/assets/icons/icon_blog.png" class="sideIcon"></a>
+          <a href="/blog"><h4>My Blog</h4></a>
+        </div>
+        <div class="mobileHide">
+          <img src="/assets/icons/icon_music.png" class="sideIcon"></a>
+          <a href="/songoftheday" style="margin-right: 5px" target="_blank" rel="noopener noreferrer"><h4>Song of the Day</h4></a>
+        </div>
+      </div>
     </div>
 
-  <br id="0">
+  <br id="">
 
     <div id="boxy">
 
@@ -33,65 +56,249 @@
 
       <h1>Sections</h1>
 
-      <h2><ol style="list-style-position: inside; padding: 0;">
+      <div>
+
+      <h2><ol>
         <li><a href="#github-links">Github Links</a></li>
         <li><a href="#installation-guides">Installation Guides</a></li>
         <li><a href="#game-collections">Game Collections</a></li>
+        <li><a href="#python-projects">Python Projects</a></li>
         <li><a href="#ti-83-games">TI-83 Games</a></li>
         <li><a href="#ti-84-ce-games">TI-84+ CE Games</a></li>
         <li><a href="#ev3-games">EV3 Games</a></li>
         <li><a href="#jcw-levels">JCW Levels</a></li>
       </ol></h2>
 
+      </div>
+
       <hr>
 
-      <h1 id="github-links">Github Links</h1>
-      <h3>Here are the links for all of my projects that are on GitHub!</h3>
+      <hr class="goto" id="github-links">
+      <h1>Github Links</h1>
+      <h3>Here are the links for all of my projects that are on GitHub (not including my python projects, they are listed <a href="/programmer/#python-projects">here</a>)!</h3>
 
       <h2><a href="https://github.com/philoxy/serverchecker" target="_blank" rel="noopener noreferrer">Server Status Checker</a></h2>
       <h3>Simple Python script that I made because I didn't want to open the Minecraft client to check if anyone's online</h3>
-
-      <h2><a href="https://github.com/philoxy/MazeTest2" target="_blank" rel="noopener noreferrer">MazeTest 2</a></h2>
-      <h3>School project (not anymore) that I am procrastinating on</h3>
 
       <h2><a href="https://github.com/philoxy/philoxy.github.io" target="blank" rel="noopener noreferrer">philoxy.github.io</a></h2>
       <h3>This website's repo</h3>
 
       <h2><a href="https://github.com/philoxy/games-sourcecode" target="_blank" rel="noopener noreferrer">Game Source Code</a></h2>
-      <h3>Source code for my TI-83, TI-84+CE, and EV3 games</h3>
+      <h3>Source code for all of my TI-83, TI-84+CE, and EV3 games</h3>
 
-      <h2><a href="https://github.com/philoxy/PhilooxysPhishing" target="_blank" rel="noopener noreferrer">Philooxys Phishing</a></h2>
-      <h3>Fishing game</h3>
-
-      <h2><a href="https://github.com/philoxy/PhlashCards" target="_blank" rel="noopener noreferrer">PhlashCards</a></h2>
-      <h3>Flashcard program made with Qt</h3>
+      <h2><a href="https://github.com/philoxy/lua" target="_blank" rel="noopener noreferrer">Lua</a></h2>
+      <h3>Repo meant to contain my small lua projects</h3>
 
       <hr>
 
-      <h1 id="installation-guides">Installation Guides</h1>
-      <h5>i bet no one knows how to install ev3 games</h5>
+      <hr class="goto" id="installation-guides">
+      <h1>Installation Guides</h1>
+      <h5>get ready its reading time</h5>
+
+      <h3>note that these may not be fully accurate!! i mean you can just like. go search up a tutorial if you want</h3>
+      <h3>also, these guides only cover running them on real hardware, not emulators!! (they should be easy enough anyways)</h3>
 
       <hr>
 
-      <div class="paragraph">
+      <div>
 
         <h2>TI-83</h2>
-        <h3>To install these games, you need a link cable (pc to calc). You can probably find one on ebay for like $12. After that, you also need the TI-Connect software (NOT TI-Connect CE, that's for the color calculators like the TI-84+ CE). Then, connect your calculator to your computer and transfer the file. It will then appear in the program menu, ready to play!</h3>
+        <details>
+          <summary>
+            <h4>Click to Show</h4>
+          </summary>
+          <h3><ul>
+            <li>Requirements
+              <ul>
+                <li>TI-83 Calculator</li>
+                <li>TI Silverlink Cable</li>
+                <li><a href="https://education.ti.com/en/products/computer-software/ti-connect-sw">TI-Connect Software</a>
+                  <ul>
+                    <li>Only for Windows and Mac. If you're on linux, then you should use <a href="http://lpg.ticalc.org/prj_tilp/">TiLP</a> (i wont cover that because i couldnt get it to work)</li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li>Installation
+              <ul>
+                <li>Download the game you want to play</li>
+                <li>Open TI-Connect, and connect your calculator to your computer with the Silverlink cable
+                  <ul>
+                    <li>Make sure that the calculator is on!</li>
+                  </ul>
+                </li>
+                <li>Send the file to your calculator
+                  <ul>
+                    <li>On Windows
+                      <ul>
+                        <li>Ensure your device is connected by opening "Device Explorer" and selecting your calculator in the popup</li>
+                        <li>Click "Send to TI Device" on the home screen</li>
+                        <li>Click "Browse" at the top, and find the file you want to send</li>
+                        <li>Click "Select Device" at the top, and find your device</li>
+                        <li>Once you have done that, click "Send to Device" at the bottom</li>
+                      </ul>
+                    </li>
+                    <li>On Mac
+                      <ul>
+                        <li>Open "Device Explorer"</li>
+                        <li>Drag and drop the file onto the window, and the program will be transferred</li>
+                      </ul>
+                    </li>
+                    <li>After the transfer finishes, you can close the program and unplug your calculator</li>
+                  </ul>
+                </li>
+                <li>Run the program
+                  <ul>
+                    <li>On your calculator, press the PRGM button</li>
+                    <li>Scroll down with the arrow buttons until you find the program you want</li>
+                    <li>Press ENTER at the bottom right of your calculator, then press it again to run the program</li>
+                    <li>The program should now run! Congrats</li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+          </ul></h3>
+        </details>
 
         <hr>
 
         <h2>TI-84+ CE</h2>
-        <h3>This is essentially the same as the TI-83, but doesn't use a proprietary cable, and instead a Mini USB-B cable. You also use the TI-Connect CE program, as it's a color edition calculator. Then you connect the calculator to your computer, transfer the file, and play!! It will also appear in the program menu, like the TI-83</h3>
+        <details>
+          <summary>
+            <h4>Click to Show</h4>
+          </summary>
+          <h3><ul>
+            <li>Requirements
+              <ul>
+                <li>TI-84+CE (expensiveee)</li>
+                <li>Mini USB Type B cable (included with calculator)</li>
+                <li><a href="https://education.ti.com/en/products/computer-software/ti-connect-ce-sw">TI-Connect CE</a>
+                  <ul>
+                    <li>Only for Windows and Mac. If you're on linux, then you should use <a href="http://lpg.ticalc.org/prj_tilp/">TiLP</a> (i wont cover that because i couldnt get it to work)</li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li>Installation
+              <ul>
+                <li>Download the game you want to play</li>
+                <li>Open TI-Connect CE, and connect your calculator to your computer with the cable
+                  <ul>
+                    <li>Make sure that the calculator is on!</li>
+                  </ul>
+                </li>
+                <li>Send the file to your calculator
+                  <ul>
+                    <li>Find the calculator in the calculator list</li>
+                    <li>Drag and drop the file onto the calculator</li>
+                    <li>A dialog box will appear. Make sure the program location is set to RAM, or you won't be able to run it!</li>
+                    <li>Click "SEND", and the program will be transferred</li>
+                    <li>After the transfer finishes, you can close the program and unplug your calculator</li>
+                  </ul>
+                </li>
+                <li>Run the program
+                  <ul>
+                    <li>On your calculator, press the "prgm" button</li>
+                    <li>Scroll down with the arrow buttons until you find the program you want</li>
+                    <li>Press ENTER at the bottom right of your calculator, then press it again to run the program</li>
+                    <li>The program should now run! Congrats</li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+          </ul></h3>
+        </details>
 
         <hr>
 
         <h2>EV3</h2>
-        <h3>To get these games on the EV3, I used something called EV3 Basic (sadly windows only), which you can get <a href="https://github.com/c0pperdragon/EV3Basic" target="_blank" rel="noopener noreferrer">here.</a> You then connect your EV3 through a Mini USB-B cable, open the EV3 Explorer app which should be installed with EV3 Basic, and transfer the file. Now you can play EV3 games!</h3>
+        <details>
+          <summary>
+            <h4>Click to Show</h4>
+          </summary>
+          <h3>To get these games on the EV3, I used something called EV3 Basic (sadly windows only), which you can get <a href="https://github.com/c0pperdragon/EV3Basic" target="_blank" rel="noopener noreferrer">here.</a> You then connect your EV3 through a Mini USB-B cable, open the EV3 Explorer app which should be installed with EV3 Basic, and transfer the file. Now you can play EV3 games!</h3>
+          <h4>This guide will be updated later, when I have the time</h4>
+        </details>
 
         <hr>
 
         <h2>JCW</h2>
-        <h3>To install these, you first need JellyCar Worlds, which you can buy on Steam for 9$ <a href="https://store.steampowered.com/app/1740930/JellyCar_Worlds/" target="_blank" rel="noopener noreferrer">here.</a> Then, locate the jellycar custom level folder (said inside the readme in my jcw levels) and put the levels in the folder. From there, open JCW, and go to Custom Levels in the main menu, select the level you want to play, and enjoy!!
+        <details>
+          <summary>
+            <h4>Click to Show</h4>
+          </summary>
+          <h3><ul>
+            <li>Requirements
+              <ul><a href="https://store.steampowered.com/app/1740930/JellyCar_Worlds/" target="_blank" rel="noopener noreferrer">JellyCar Worlds on Steam</a></ul>
+            </li>
+            <li>Installation
+              <ul>
+                <li>Find the location of the game
+                  <ul>
+                    <li>On Windows: C:\Users\&lt;username&gt;\AppData\LocalLow\Walaber\JellyCar Worlds\&lt;your steam id&gt;\CustomLevels\</li>
+                    <li>On Linux: ill find out later</li>
+                    <li>On Mac: yeah i dont know this either i dont have a mac to test it on, mines too old</li>
+                  </ul>
+                </li>
+                <li>Put the .jcwlvl files inside the folder</li>
+                <li>Run the game, and they should appear in the custom levels menu! Congrats</li>
+              </ul>
+            </li>
+          </ul></h3>
+        </details>
+        <hr>
+
+        <h2>Python Programs</h2>
+        <details>
+          <summary>
+            <h4>Click to Show</h4>
+          </summary>
+          <h3><ul>
+            <li>Requirements
+              <ul>
+                <li><a href="https://www.python.org/">Python</a></li>
+                <li><a href="https://pyga.me/">pygame-ce</a>
+                  <ul>
+                    <li>After you have Python installed, type <code>pip install pygame-ce</code> into your terminal
+                      <ul>
+                        <li>Powershell on Windows</li>
+                        <li>Terminal on Mac and Linux</li>
+                      </ul>
+                    </li>
+                  </ul>
+                </li>
+                <li>Get the Game Files
+                  <ul>
+                    <li>Using <code>git clone</code>
+                      <ul>
+                        <li>On Mac or Linux, you can simply type <code>git clone</code>, followed by the link to the github repository into the terminal</li>
+                        <li>On Windows, you have to install <a href="https://git-scm.com/install/windows">Git for Windows</a> first</li>
+                      </ul>
+                    </li>
+                  </ul>
+                </li>
+                <li>Running the Game
+                  <ul>
+                    <li>In your terminal, type <code>cd</code>, followed by the name of the github repository
+                      <ul>
+                        <li>For example, the name of the repository <code>https://github.com/philoxy/Attempt2</code> would be <code>Attempt2</code></li>
+                      </ul>
+                    </li>
+                    <li>Then, you can run the game! Congrats
+                      <ul>
+                        <li>On Windows, the command is <code>py main.py</code>, while on Mac or Linux, the command is <code>python3 main.py</code>
+                          <ul>The name for files can vary across different programs, but all of my programs use <code>main.py</code> as the file name</ul>
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+          </ul></h3>
+        </details>
+        </h3>
+
       </div>
 
 
@@ -121,6 +328,137 @@
 
       <hr>
 
+      <h1 id="python-projects">Python Games</h1>
+      <h5>Finally something you can actually play</h5>
+
+      <hr>
+
+      <div class="paragraph" id="mt2">
+
+        <h2>MazeTest2</h2>
+        <h3>added ladders to hate list</h3>
+
+        <hr>
+
+        <h3>This is my first ever python game (again for a school project)
+        <br>yet another maze game!! This is a sequel to mazetest which is a sequel to thvi so technically this is thvi 3 as well
+        <br>this is also an abandoned project that i come back to rarely, so dont expect any updates
+        <br>anyways have fun playing my first python game!!
+        </h3>
+
+        <hr>
+
+        <h3>Screenshots</h3>
+
+        <img src="/assets/screenshots/mt2/mt2_1.png" alt="MazeTest2 Title Screen">
+        <img src="/assets/screenshots/mt2/mt2_2.png" alt="MazeTest2 Level 1">
+        <img src="/assets/screenshots/mt2/mt2_3.png" alt="MazeTest2 Level 2">
+
+        <hr>
+
+        <h3>Links</h3>
+
+        <a href="https://github.com/philoxy/MazeTest2/" target="_blank" rel="noopener noreferrer"><button><h4>GitHub Repo</h4></button></a>
+
+        <a href="https://github.com/philoxy/MazeTest2/releases" target="_blank" rel="noopener noreferrer"><button><h4>Compiled Binaries</h4></button></a>
+
+        <hr>
+
+      </div>
+
+      <div class="paragraph" id="phph">
+
+        <h2>Philooxy's Phishing</h2>
+        <h3>No its not actually phishing</h3>
+
+        <hr>
+
+        <h3>my SECOND python game oh boy
+        <br>I made this only becasue my friend liked fishing in minecrap
+        <br>it has significantly less bugs, and is just better in general
+        <br>theres even a 2 player mode!!!
+        <br>also the first game to feature soday and evil soday!!
+        </h3>
+
+        <hr>
+
+        <h3>Screenshots</h3>
+
+        <img src="/assets/screenshots/phph/php_1.png" alt="PHPH Title Screen">
+        <img src="/assets/screenshots/phph/php_2.png" alt="PHPH Singleplayer">
+        <img src="/assets/screenshots/phph/php_3.png" alt="PHPH 2 Player">
+
+        <hr>
+
+        <h3>Links</h3>
+
+        <a href="https://github.com/philoxy/PhilooxysPhishing/" target="_blank" rel="noopener noreferrer"><button><h4>GitHub Repo</h4></button></a>
+
+        <hr>
+
+      </div>
+
+      <div class="paragraph" id="cards">
+
+        <h2>Phlashcards</h2>
+        <h3>i sure do love using ph</h3>
+
+        <hr>
+
+        <h3>not a game this time, its a study tool
+        <br>i made this because i had to quickly study for a test
+        <br>so i used this as an excuse to not study
+        <br>although, apparently my laptop is too old to support qt6, so its kinda useless now and i dont really use it
+        <br>anyways have fun studying or wahtever
+        </h3>
+
+        <hr>
+
+        <h3>Screenshots</h3>
+
+        <h4>ill add them later when i get on a computer that can run it</h4>
+
+        <hr>
+
+        <h3>Links</h3>
+
+        <a href="https://github.com/philoxy/Phlashcards/" target="_blank" rel="noopener noreferrer"><button><h4>GitHub Repo</h4></button></a>
+
+        <hr>
+
+      </div>
+
+      <div class="paragraph" id="platformer">
+
+        <h2>Attempt 2</h2>
+        <h3>I may suck at naming</h3>
+
+        <hr>
+
+        <h3>this is my <b>second attempt</b> at a platformer
+        <br>mazetest2 was actually supposed to be one, but i gave up because i didnt know how to make one
+        <br>This is currently my new project that im working on, so there will be more frequent updates (after i finish this website update)
+        <br>anyways, have fun!!!
+        </h3>
+
+        <hr>
+
+        <h3>Screenshots</h3>
+
+        <img src="/assets/screenshots/at2/at2_1.png" alt="Attempt 2 Gameplay">
+        <img src="/assets/screenshots/at2/at2_2.png" alt="Attempt 2 Gameplay 2">
+        <img src="/assets/screenshots/at2/at2_3.png" alt="Attempt 2 2 Player Mode">
+
+        <hr>
+
+        <h3>Links</h3>
+
+        <a href="https://github.com/philoxy/Attempt2/" target="_blank" rel="noopener noreferrer"><button><h4>GitHub Repo</h4></button></a>
+
+      </div>
+
+      <hr>
+
       <h1 id="ti-83-games">TI-83 Games</h1>
       <h5>i have 19 of these calculators</h5>
 
@@ -141,13 +479,13 @@
 
         <div class="screenshot">
 
-          <img src="/games/83_games/THVI_83_1.BMP" alt="THVI menu">
+          <img src="/assets/screenshots/thvi/THVI_83_1.BMP" alt="THVI menu">
 
         </div>
 
         <div class="screenshot">
 
-          <img src="/games/83_games/THVI_83_2.BMP" alt="Gameplay screenshot">
+          <img src="/assets/screenshots/thvi/THVI_83_2.BMP" alt="Gameplay screenshot">
 
         </div>
 
@@ -155,7 +493,7 @@
 
         <div class="screenshot">
 
-          <img src="/games/83_games/THVI_83_3.BMP" alt="Gameplay screenshot 2">
+          <img src="/assets/screenshots/thvi/THVI_83_3.BMP" alt="Gameplay screenshot 2">
 
         </div>
 
@@ -185,13 +523,13 @@
 
         <div class="screenshot">
 
-          <img src="/games/83_games/THVI2_83_1.BMP" alt="THVI 2 menu">
+          <img src="/assets/screenshots/thvi2/THVI2_83_1.BMP" alt="THVI 2 menu">
 
         </div>
 
         <div class="screenshot">
 
-          <img src="/games/83_games/THVI2_83_2.BMP" alt="THVI 2 prologue">
+          <img src="/assets/screenshots/thvi2/THVI2_83_2.BMP" alt="THVI 2 prologue">
 
         </div>
 
@@ -234,6 +572,8 @@
 
       </div>
 
+      <hr>
+
       <h1 id="ti-84-ce-games">TI-84+ CE Games</h1>
       <h5>COLOR!!!!!111</h5>
 
@@ -254,7 +594,7 @@
 
         <div class="screenshot">
 
-          <img src="/games/84_games/thvi_84_1.png" alt="THVI-84 menu">
+          <img src="/assets/screenshots/thvi84/thvi_84_1.png" alt="THVI-84 menu">
 
         </div>
 
@@ -262,7 +602,7 @@
 
         <h3>Downloads</h3>
 
-        <a href="/games/84_games/THVI_84.8xp"><button><h4>THVI-84 1.0</h4></button></a>
+        <a href="/games/84_games/thvi/THVI_84.8xp"><button><h4>THVI-84 1.0</h4></button></a>
 
         <hr>
 
@@ -279,21 +619,19 @@
 
         <hr>
 
-      </div>
-
         <div>
 
           <h3>Screenshots</h3>
 
           <div class="screenshot">
 
-            <img src="/games/84_games/mazetest_84_1.png" alt="MAZETEST theme selection">
+            <img src="/assets/screenshots/mt/mazetest_84_1.png" alt="MAZETEST theme selection">
 
           </div>
 
           <div class="screenshot">
 
-            <img src="/games/84_games/mazetest_84_2.png" alt="MAZETEST menu">
+            <img src="/assets/screenshots/mt/mazetest_84_2.png" alt="MAZETEST menu">
 
           </div>
 
@@ -301,13 +639,13 @@
 
           <div class="screenshot">
 
-            <img src="/games/84_games/mazetest_84_3.png" alt="MAZETEST story (144p edition)">
+            <img src="/assets/screenshots/mt/mazetest_84_3.png" alt="MAZETEST story (144p edition)">
 
           </div>
 
           <div class="screenshot">
 
-            <img src="/games/84_games/mazetest_84_4.png" alt="MAZETEST gameplay (144p edition)">
+            <img src="/assets/screenshots/mt/mazetest_84_4.png" alt="MAZETEST gameplay (144p edition)">
 
           </div>
 
@@ -317,7 +655,7 @@
 
         <div class="screenshot">
 
-            <img src="/games/84_games/mazetest_84_5.png" alt="MAZETEST win screen">
+            <img src="/assets/screenshots/mt/mazetest_84_5.png" alt="MAZETEST win screen">
 
         </div>
 
@@ -335,6 +673,8 @@
 
       <hr>
 
+      </div>
+
       <div class="paragraph">
 
         <h2>ETG (epic timing game)</h2>
@@ -346,47 +686,47 @@
 
         <hr>
 
-      </div>
-
         <div>
 
           <h3>Screenshots</h3>
 
           <div class="screenshot">
 
-            <img src="/games/84_games/etg_84_1.png" alt="ETG main menu">
+            <img src="/assets/screenshots/etg/etg_84_1.png" alt="ETG main menu">
 
           </div>
 
           <div class="screenshot">
 
-            <img src="/games/84_games/etg_84_2.png" alt="ETG instructions">
+            <img src="/assets/screenshots/etg/etg_84_2.png" alt="ETG instructions">
 
           </div>
 
+          <hr>
+
+          <h3>Downloads</h3>
+
+          <a href="/games/84_games/ETGv2.8xp"><button><h4>ETG 2.0</h4></button></a>
+          <a href="/games/84_games/ETGDEBUGv2.8xp"><button><h4>ETG 2.0 (debug)</h4></button></a>
+
+          <br>
+
+          <a href="/games/84_games/ETGv3.8xp"><button><h4>ETG 3.0</h4></button></a>
+          <a href="/games/84_games/ETGDEBUGv3.8xp"><button><h4>ETG 3.0 (debug)</h4></button></a>
+
+          <br>
+
+          <a href="/games/84_games/ETGv3_5.8xp"><button><h4>ETG 3.5</h4></button></a>
+          <a href="/games/84_games/ETGDEBUGv3_5.8xp"><button><h4>ETG 3.5 (debug)</h4></button></a>
+
+          <br>
+
+          <a href="/games/84_games/ETGv3_5_r2.8xp"><button><h4>ETG 3.5.1</h4></button></a>
+          <a href="/games/84_games/ETGDEBUGv3_5_r2.8xp"><button><h4>ETG 3.5.1 (debug)</h4></button></a>
+
         </div>
 
-        <hr>
-
-        <h3>Downloads</h3>
-
-        <a href="/games/84_games/ETGv2.8xp"><button><h4>ETG 2.0</h4></button></a>
-        <a href="/games/84_games/ETGDEBUGv2.8xp"><button><h4>ETG 2.0 (debug)</h4></button></a>
-
-        <br>
-
-        <a href="/games/84_games/ETGv3.8xp"><button><h4>ETG 3.0</h4></button></a>
-        <a href="/games/84_games/ETGDEBUGv3.8xp"><button><h4>ETG 3.0 (debug)</h4></button></a>
-
-        <br>
-
-        <a href="/games/84_games/ETGv3_5.8xp"><button><h4>ETG 3.5</h4></button></a>
-        <a href="/games/84_games/ETGDEBUGv3_5.8xp"><button><h4>ETG 3.5 (debug)</h4></button></a>
-
-        <br>
-
-        <a href="/games/84_games/ETGv3_5_r2.8xp"><button><h4>ETG 3.5.1</h4></button></a>
-        <a href="/games/84_games/ETGDEBUGv3_5_r2.8xp"><button><h4>ETG 3.5.1 (debug)</h4></button></a>
+      </div>
 
       <hr>
 
@@ -427,6 +767,8 @@
 
       <h1 id="jcw-levels">JellyCar Worlds Levels</h1>
       <h5>finally, something modern</h5>
+
+      <hr>
 
       <div class="paragraph">
 
