@@ -16,6 +16,7 @@ This website might be moved to a different hosting service or even be self-hoste
 * [ ] New pages??
 * [ ] Make website more accessible (html validation)
 * [ ] Draw new website button (the current one kinda sucks)
+* [ ] Fix some mobile bugs
 
 ## Changelog
 
