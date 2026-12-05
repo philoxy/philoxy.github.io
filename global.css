@@ -81,7 +81,7 @@ hr {
   width: 60%;
 }
 
-h1, h2, h3, h4, h5 {
+h1, h2, h3, h4, h5, p, li{
   text-shadow: 2px 2px 2px #000000;
   color: var(--txtcol);
 }
@@ -92,13 +92,13 @@ h4 {
   display: inline;
 }
 
-a, a > h1, a > h2, a > h3, a > h4, a > h5, a > h6, .hiddenLink {
+a, a > h1, a > h2, a > h3, a > h4, a > h5, a > h6, a > p, .hiddenLink {
   transition-duration: var(--transition-duration);
   color: var(--txtcol);
   text-shadow: 2px 2px 2px #000000;
 }
 
-a:hover, a:hover > h1, a:hover > h2, a:hover > h3, a:hover > h4, a:hover > h5, a:hover > h6, .hiddenLink {
+a:hover, a:hover > h1, a:hover > h2, a:hover > h3, a:hover > h4, a:hover > h5, a:hover > h6, a:hover > p, .hiddenLink {
   color: #aaaaff;
   text-shadow: 2px 2px 2px #000000;
 }
@@ -269,10 +269,6 @@ img {
     background-color: var(--bgcol1);
   }
 
-  h4 {
-    zoom: 100%;
-  }
-
   button {
     width: 80%
   }
@@ -319,9 +315,9 @@ img {
     zoom: 100%;
     width: 100%;
     margin: 0px;
-    margin-top: 80px;
-    border-radius: 0px;
     border: 0px;
+    margin-top: 100px;
+    border-radius: 0px;
   }
 
 }
