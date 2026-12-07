@@ -7,40 +7,11 @@
     <title>Blog</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="/global.css">
+    <?php include '../topbar.php'; ?>
 
   </head>
 
   <body>
-
-    <div id="topbar">
-      <div style="display: flex; justify-content: space-around; align-items: center; margin-top: 10px; margin-bottom: 10px; flex-grow: 5;">
-        <div>
-          <a href="/">
-          <img src="/assets/icons/icon_logo2.png" class="logo" alt="">
-          </a>
-        </div>
-        <div class="vl mobileShow" style="height: 40px;"></div>
-        <div>
-          <img src="/assets/icons/icon_arrowup.png" class="sideIcon" alt="">
-          <a href="#"><h4>Back to Top</h4></a>
-        </div>
-        <div class="vl mobileHide" style="height: 40px;"></div>
-        <div class="mobileHide">
-          <img src="/assets/icons/icon_projects.png" class="sideIcon" alt="">
-          <a href="/programmer"><h4>My Projects</h4></a>
-        </div>
-        <div class="mobileHide">
-          <img src="/assets/icons/icon_blog.png" class="sideIcon" alt="">
-          <a href="/blog"><h4>My Blog</h4></a>
-        </div>
-        <div class="mobileHide">
-          <img src="/assets/icons/icon_music.png" class="sideIcon" alt="">
-          <a href="/songoftheday" style="margin-right: 5px" target="_blank" rel="noopener noreferrer"><h4>Song of the Day</h4></a>
-        </div>
-      </div>
-    </div>
-
-  
 
     <div id="boxy">
 
@@ -68,6 +39,7 @@
         <li><a href="#16">MAZETEST2 update</a></li>
         <li><a href="#17">Update after like 2 months</a></li>
         <li><a href="#18">bi-montly website update</a></li>
+        <li><a href="#19">NEW DOMAIN</a></li>
       </ol></h2>
 
       <hr>
@@ -75,7 +47,7 @@
       <hr class="goto" id="1">
       <div>
           <h1>the blog exists now</h1>
-          <h5>14th Apr 2026</h5>
+          <p>14th Apr 2026</p>
           <h3>i finally made a blog post WOW!!!!
           <br>there isnt much to say though other than that im too lazy to work on the other pages right now fghkhjgmjkyh
           <br>there will be a new about page though!!! soon...</h3>
@@ -87,7 +59,7 @@
       <hr class="goto" id="2">
       <div>
           <h1>update</h1>
-          <h5>14th Apr 2026</h5>
+          <p>14th Apr 2026</p>
           <h3>the about page exists now!! yay!!!
           <br>now some random things that i did recently uhhhh
           <br>i beat the first 6 cups in ring racers!! (i have no life so it took like 1 hour) im gonna try to transfer my save data to my macbook so that i can play games in class
@@ -100,7 +72,7 @@
       <hr class="goto" id="3">
       <div>
           <h1>color scheme</h1>
-          <h5>14th Apr 2026</h5>
+          <p>14th Apr 2026</p>
           <h3>the color scheme for this page kinda sucks... im gonna change it later when i find a good color
           <br>yes thats the entire blog post</h3>
 
@@ -111,7 +83,7 @@
       <hr class="goto" id="4">
       <div>
           <h1>new page</h1>
-          <h5>15th Apr 2026</h5>
+          <p>15th Apr 2026</p>
           <h3>the new page exists now!!! its the about page where you can learn about the website and stuff</h3>
 
       </div>
@@ -121,7 +93,7 @@
       <hr class="goto" id="5">
       <div>
           <h1>update pushed back</h1>
-          <h5>17th Apr 2026 9:16 AM</h5>
+          <p>17th Apr 2026 9:16 AM</p>
           <h3>i got lazy and didnt push the new update... but now i have!!! yaya</h3>
       </div>
 
@@ -130,7 +102,7 @@
       <hr class="goto" id="6">
       <div>
           <h1>Bennis</h1>
-          <h5>17th Apr 2026 9:17 AM</h5>
+          <p>17th Apr 2026 9:17 AM</p>
           <h3>Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis Bennis </h3>
       </div>
 
@@ -139,7 +111,7 @@
       <hr class="goto" id="7">
       <div>
           <h1>where did you go (jellycar 2)</h1>
-          <h5>19th Apr 2026 8:55 PM</h5>
+          <p>19th Apr 2026 8:55 PM</p>
           <h3>wowow new typeface!!!
           <br>its called the ubuntu font
           <br>it was actually meant to be here a while ago... not sure what happened to it
@@ -156,7 +128,7 @@
       <hr class="goto" id="8">
       <div>
         <h1>servers are down</h1>
-        <h5>14th Apr 2026</h5>
+        <p>14th Apr 2026</p>
         <h3>most of the servers are down right now because apparently my servers used
         <br>SEVEN TERABYTES
         <br>of network like what????? how????????
@@ -171,7 +143,7 @@
       <hr class="goto" id="9">
       <div>
         <h1>Minecrap</h1>
-        <h5>5th May 2026 2:52 PM</h5>
+        <p>5th May 2026 2:52 PM</p>
         <h3>I love building bricks in Minecrap
         <br>unfortunately someone else didnt... so the minecraft server got GRIEFED!!!!11111
         <br>you see this is why we cant have nice things
@@ -189,7 +161,7 @@
       <hr class="goto" id="10">
       <div id="10">
         <h1>open source</h1>
-        <h5>7th May 2026 2:59 PM</h5>
+        <p>7th May 2026 2:59 PM</p>
         <h3>wow this is a long one
         <br>brace yourself
         <br><br>my ti-83 and ti-84 games are now officially open source!!!!
@@ -217,7 +189,7 @@
       <hr class="goto" id="11">
       <div>
         <h1>DeltaruneDeltarune</h1>
-        <h5>17th May 2026 10:21 PM</h5>
+        <p>17th May 2026 10:21 PM</p>
         <h3>i recently beat deltarune chapters 3 and 4 again and now im obsessed with deltarune asdfasdfasdf
         <br>i love tenna so much hes so <s>glooby</s> groovy
         <br>:TennaDance: :TennaDance:
@@ -241,7 +213,7 @@
       <hr class="goto" id="12">
       <div>
         <h1>game status</h1>
-        <h5>24th May 2026</h5>
+        <p>24th May 2026</p>
         <h3>youre all probably wondering how the games going!!!
         <br>and the answer is:
         <br>not good
@@ -265,7 +237,7 @@
       <hr class="goto" id="13">
       <div>
         <h1>game status two</h1>
-        <h5>26th May 2026 11:30 AM</h5>
+        <p>26th May 2026 11:30 AM</p>
         <h3>yay i remembered to include the time this time (no one cares)
         <br>anyways a new update on the game i worked on it a bit and now i have basic movement
         <br>Unfortunately i only have 3 weeks to finish this
@@ -284,7 +256,7 @@
       <hr class="goto" id="14">
       <div>
         <h1>birtday</h1>
-        <h5>1st Jun 2026 2:54 PM</h5>
+        <p>1st Jun 2026 2:54 PM</p>
         <h3>oh mah gah its my BIRTHDAY TDOAY YAYAYAYA ASDHFLJHASDFKJASDFKJ
         <br>now i can finally play my nintendo switch gamesss
         <br>im excited to see what my mii in tomodachi life says because its their birthday too (its a self-insert)
@@ -302,7 +274,7 @@
       <hr class="goto" id="15">
       <div>
         <h1>game status three & knuckles</h1>
-        <h5>4th Jun 2026 1:23 PM</h5>
+        <p>4th Jun 2026 1:23 PM</p>
         <h3>hi hello
         <br>youre probably wondering how my game is going
         <br>and its going pretty good now actually
@@ -325,21 +297,24 @@
 
       <hr class="goto" id="16">
       <div>
-          <h1>MAZETEST2 update</h1>
-          <h5>3rd Aug 2026 6:36PM</h5>
-          <h3>wow its been a while since ive touched this website
-          <br>since it was summer i stopped working on my projects so i could play video games instead
-          <br>but now i got back to working on them so yay
-          <br>mostly ive been playing minecraft on my server
-          <br>i might readd the ip to the servers page because i now have something to protect against random people joining and griefing everything
-          <br>Ok so about mazetest2
-          <br>i started working on that interactions update again and now there are npcs
-          <br>in a maze game
-          <br>that makes so much sense
-          <br>anyways i still have one more thing to finish before i release it so yeah
-          <br>i might release it tommorow or something
-          <br>anyways thats it for now
-          <br>bye
+        <h1>MAZETEST2 update</h1>
+        <p>3rd Aug 2026 6:36PM</p>
+        <div class="blogText">
+          <p>wow its been a while since ive touched this website
+            <br>since it was summer i stopped working on my projects so i could play video games instead
+            <br>but now i got back to working on them so yay
+            <br>mostly ive been playing minecraft on my server
+            <br>i might readd the ip to the servers page because i now have something to protect against random people joining and griefing everything
+            <br>Ok so about mazetest2
+            <br>i started working on that interactions update again and now there are npcs
+            <br>in a maze game
+            <br>that makes so much sense
+            <br>anyways i still have one more thing to finish before i release it so yeah
+            <br>i might release it tommorow or something
+            <br>anyways thats it for now
+            <br>bye
+          </p>
+        </div>
       </div>
 
       <hr>
@@ -347,16 +322,18 @@
       <hr class="goto" id="17">
       <div>
         <h1>Update after like 2 months</h1>
-        <h5>27th Sep 2026 5:21 PM</h5>
-        <h3>Hi guys back after 3 bajillion years again
-        <br>Recently ive been mostly gaming,,, but ive also done a bit of programming over the summer!!
-        <br>I made a new fishing game called Philooxys Phishing, its in the github links section on the projects page
-        <br>no its not actually phishing its just called that
-        <br>I also made a flashcard program called PhlashCards (same place) because school was coming up songoftheday
-        <br>and currently im working on a 3D chess game so yeah
-        <br>Anyways i hope i dont forget about this site for another 3 months
-        <br>see ya
-        </h3>
+        <p>27th Sep 2026 5:21 PM</p>
+        <div class="blogText">
+          <p>Hi guys back after 3 bajillion years again
+            <br>Recently ive been mostly gaming,,, but ive also done a bit of programming over the summer!!
+            <br>I made a new fishing game called Philooxys Phishing, its in the github links section on the projects page
+            <br>no its not actually phishing its just called that
+            <br>I also made a flashcard program called PhlashCards (same place) because school was coming up songoftheday
+            <br>and currently im working on a 3D chess game so yeah
+            <br>Anyways i hope i dont forget about this site for another 3 months
+            <br>see ya
+          </p>
+        </div>
       </div>
 
       <hr>
@@ -364,27 +341,54 @@
       <hr class="goto" id="18">
       <div>
         <h1>bi-monthly website update</h1>
-        <h5>3rd Dec 2026 12:25 PM</h5>
-        <h3>Hey guys im back
-        <br>ive been mostly just gaming as well as working on my new game
-        <br>the new game is Attempt 2 (i might change the name later or something)
-        <br>its just a basic platformer but ive always wanted to make one so
-        <br>
-        <br>i recently found out about Uncanny Cat Golf and it's
-        </h3>
-        <img src="/assets/blog/peak.gif" style="border: none;">
-        <h3>also the music is really good so i used one of the songs as the song of the day!!
-        <br>you can find the ost <a href="https://sh2k.bandcamp.com/album/uncanny-cat-golf-original-soundtrack" target="_blank" rel="noopener noreferrer">here</a>!!
-        <br>oh also you can get the game <a href="https://slappyhappy2000.itch.io/uncanny-cat-golf" target="_blank" rel="noopener noreferrer">here</a>
-        <br>
-        <br>after im finished with this website update ill probably go back to working on attempt 2
-        <br>
-        <br>
+        <p>3rd Dec 2026 12:25 PM</p>
+        <div class="blogText">
+          <p>Hey guys im back
+            <br>ive been mostly just gaming as well as working on my new game
+            <br>the new game is Attempt 2 (i might change the name later or something)
+            <br>its just a basic platformer but ive always wanted to make one so
+            <br>
+            <br>i recently found out about Uncanny Cat Golf and it's
+          </p>
+          <img src="/assets/blog/peak.gif" style="border: none;">
+            <p>also the music is really good so i used one of the songs as the song of the day!!
+            <br>you can find the ost <a href="https://sh2k.bandcamp.com/album/uncanny-cat-golf-original-soundtrack" target="_blank" rel="noopener noreferrer">here</a>!!
+            <br>oh also you can get the game <a href="https://slappyhappy2000.itch.io/uncanny-cat-golf" target="_blank" rel="noopener noreferrer">here</a>
+            <br>
+            <br>after im finished with this website update ill probably go back to working on attempt 2
+          </p>
         <details>
-          <summary>3D CHESS GAME UPDATE???</summary>
-            <h5>i gave up</h5>
-          </details>
+          <summary>
+            3D CHESS GAME UPDATE???
+          </summary>
+          <p>i gave up</p>
+        </details>
         </h3>
+      </div>
+
+      <hr>
+
+      <hr class="goto" id="19">
+      <div>
+        <h1>NEW DOMAIN</h1>
+        <p>7th Dec 2026 11:26 AM</p>
+        <div class="blogText">
+          <p>you probably noticed now but I HAVE A NEW DOMAIN YAYA
+            <br>ive always wanted philooxy.net and now i have it so
+            <br>the main reason i wanted to switch like now is because i didnt like pasting the topbar to every page... so i decided to switch to my own server to use php!! and like databases or something i dunno
+            <br>and the <a href="https://philoxy.github.io" target="_blank" rel="noopener noreferrer">old page</a> is now just a redirect to this new one, so that people who used the website before know where to go
+            <br>anyways thanks to my dad for paying 20 a year for this thing because im Broke
+          </p>
+          <p>also im working on making this website better for those html validators because uhhh why not
+            <br>EXCEPT for the buttons. im not changing those unless i learn js which ill probably do like. later
+          </p>
+          <details>
+            <summary>
+              ATTEMPT 2 UPDATE???
+            </summary>
+            <p>ill work on it after i finish this website thingy</p>
+          </details>
+        </div>
       </div>
 
       <hr>

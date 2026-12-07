@@ -9,6 +9,12 @@ body {
   --btncol-hvr: var(--blog-btncol-hvr)
 }
 
+.blogText {
+  font-size: 20px;
+  width: 80%;
+  margin: auto;
+}
+
 /*
 unused color schemes (uncomment if you dare)
 

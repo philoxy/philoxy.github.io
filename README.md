@@ -1,4 +1,4 @@
-# [philoxy.github.io](philoxy.github.io)
+# [philooxy.net!](philooxy.net)
 
 <h3>Hello, welcome to Philooxy's horribly coded website!!</h3>
 
@@ -12,7 +12,7 @@ The website has many things, including a blog, a list of all my projects, server
 This website might be moved to a different hosting service or even be self-hosted soon so that I can use a different domain name (this repo will still be here!)
 
 ## To-Do List
-* [ ] Switch to a different hosting service
+* [x] Switch to a different hosting service
 * [ ] New pages??
 * [ ] Make website more accessible (html validation)
 * [ ] Draw new website button (the current one kinda sucks)
@@ -20,4 +20,4 @@ This website might be moved to a different hosting service or even be self-hoste
 
 ## Changelog
 
-The changelog has been moved to <a href="https://philoxy.github.io/changelog">this page</a> because Im lazy and I dont want to have to update it every time
+The changelog has been moved to <a href="https://philooxy.net/changelog">this page</a> because Im lazy and I dont want to have to update it every time
