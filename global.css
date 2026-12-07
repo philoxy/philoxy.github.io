@@ -7,49 +7,6 @@
   --index-bgcol2: #cc0505;
   --index-btncol-brd: #ff6666;
   --index-btncol-hvr: #dd3535;
-
-  --about-bgcol1: #ff3566;
-  --about-bgcol2: #cc0030;
-  --about-btncol-brd: #ff3566;
-  --about-btncol-hvr: #ee3366;
-
-  --proj-bgcol1: #ff8c00;
-  --proj-bgcol2: #cc4c00;
-  --proj-btncol-brd: #ff9c00;
-  --proj-btncol-hvr: #dd6c00;
-
-  --serv-bgcol1: #35ee35;
-  --serv-bgcol2: #00bb00;
-  --serv-btncol-brd: #66ff66;
-  --serv-btncol-hvr: #25cc25;
-
-  --blog-bgcol1: #66ff99;
-  --blog-bgcol2: #33cc66;
-  --blog-btncol-brd: #aaffdd;
-  --blog-btncol-hvr: #55ee88;
-
-  --sasq-bgcol1: #00eedd;
-  --sasq-bgcol2: #00ccbb;
-  --sasq-btncol-brd: #00ffee;
-  --sasq-btncol-hvr: #00ccbb;
-
-  --chlog-bgcol1: #3377bb;
-  --chlog-bgcol2: #114488;
-  --chlog-btncol-brd: #5599dd;
-  --chlog-btncol-hvr: #1166aa;
-
-  --char-bgcol1: #3535ee;
-  --char-bgcol2: #0000bb;
-  --char-btncol-brd: #0044dd;
-  --char-btncol-hvr: #2525cc;
-
-  --mus-bgcol1: #dd25dd;
-  --mus-bgcol2: #aa00aa;
-  --mus-btncol-brd: #ee35ee;
-  --mus-btncol-hvr: #cc15cc;
-
-  --art-bgcol1: #ff00ac;
-  --art-bgcol2: #d0008c;
 }
 
 :root {
@@ -58,7 +15,7 @@
 
 @font-face {
   font-family: "Ubuntu Regular";
-  src: url("/assets/Ubuntu.ttf");
+  src: url("/Ubuntu.ttf");
 }
 
 body {
