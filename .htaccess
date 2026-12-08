@@ -1,1 +1,2 @@
+AllowOverride All
 ErrorDocument 404 /404/index.html
