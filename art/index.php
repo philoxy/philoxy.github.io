@@ -5,8 +5,8 @@
   <head>
 
     <title>My Art!!</title>
-    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="/global.css">
+    <link rel="stylesheet" href="style.css">
     <?php include '../topbar.php'; ?>
 
   </head>

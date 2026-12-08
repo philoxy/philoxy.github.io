@@ -1,15 +1,14 @@
 <!DOCTYPE html>
-
-<!-- this has got to be the most inconsistently formatted page ever -->
 <html lang="en">
   <meta name="viewport" content="max-width=device-width , initial-scale=1">
 
   <head>
 
     <title>My Projects</title>
-    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="/global.css">
+    <link rel="stylesheet" href="style.css">
     <?php include '../topbar.php'; ?>
+
     
   </head>
 
@@ -20,8 +19,8 @@
       <div>
 
         <h1>My Projects</h1>
-        <h2>This is a page showing all the things I've coded!!<br>Have fun playing!</h2>
-        <h2>Check the installation guide section for how to install them.</h2>
+        <h2>This is a page showing all the things I've coded!!<br>Have fun playing!
+        <br>Check the installation guide section for how to install them</h2>
 
       </div>
 
@@ -29,7 +28,7 @@
 
       <div>
 
-      <h2><ol>
+      <ol>
         <li><a href="#github-links">Github Links</a></li>
         <li><a href="#installation-guides">Installation Guides</a></li>
         <li><a href="#game-collections">Game Collections</a></li>
@@ -38,7 +37,7 @@
         <li><a href="#ti-84-ce-games">TI-84+ CE Games</a></li>
         <li><a href="#ev3-games">EV3 Games</a></li>
         <li><a href="#jcw-levels">JCW Levels</a></li>
-      </ol></h2>
+      </ol>
 
       </div>
 
@@ -46,28 +45,28 @@
 
       <hr class="goto" id="github-links">
       <a href="#github-links"><h1>Github Links</h1></a>
-      <h3>Here are the links for all of my projects that are on GitHub (not including my python projects, they are listed <a href="/programmer/#python-projects">here</a>)!</h3>
+      <p>Here are the links for all of my projects that are on GitHub (not including my python projects, they are listed <a href="/programmer//#python-projects">here</a>)!</p>
 
       <h2><a href="https://github.com/philoxy/serverchecker" target="_blank" rel="noopener noreferrer">Server Status Checker</a></h2>
-      <h3>Simple Python script that I made because I didn't want to open the Minecraft client to check if anyone's online</h3>
+      <p>Simple Python script that I made because I didn't want to open the Minecraft client to check if anyone's online</p>
 
       <h2><a href="https://github.com/philoxy/philoxy.github.io" target="blank" rel="noopener noreferrer">philoxy.github.io (philooxy.net)</a></h2>
-      <h3>This website's repo</h3>
+      <p>This website's repo</p>
 
       <h2><a href="https://github.com/philoxy/games-sourcecode" target="_blank" rel="noopener noreferrer">Game Source Code</a></h2>
-      <h3>Source code for all of my TI-83, TI-84+CE, and EV3 games</h3>
+      <p>Source code for all of my TI-83, TI-84+CE, and EV3 games</p>
 
       <h2><a href="https://github.com/philoxy/lua" target="_blank" rel="noopener noreferrer">Lua</a></h2>
-      <h3>Repo meant to contain my small lua projects</h3>
+      <p>Repo meant to contain my small lua projects</p>
 
       <hr>
 
       <hr class="goto" id="installation-guides">
       <a href="#installation-guides"><h1>Installation Guides</h1></a>
-      <h5>get ready its reading time</h5>
+      <p>get ready its reading time</p>
 
-      <h3>note that these may not be fully accurate!! i mean you can just like. go search up a tutorial if you want</h3>
-      <h3>also, these guides only cover running them on real hardware, not emulators!! (they should be easy enough anyways)</h3>
+      <p>note that these may not be fully accurate!! i mean you can just like. go search up a tutorial if you want</p>
+      <p>also, these guides only cover running them on real hardware, not emulators!! (they should be easy enough anyways)</p>
 
       <hr>
 
@@ -76,7 +75,7 @@
         <h2>TI-83</h2>
         <details>
           <summary>
-            <h4>Click to Show</h4>
+            Click to Show
           </summary>
           <div>
           <ul>
@@ -138,7 +137,7 @@
         <h2>TI-84+ CE</h2>
         <details>
           <summary>
-            <h4>Click to Show</h4>
+            Click to Show
           </summary>
           <ul>
             <li>Requirements
@@ -187,10 +186,10 @@
         <h2>EV3</h2>
         <details>
           <summary>
-            <h4>Click to Show</h4>
+            Click to Show
           </summary>
           <p>To get these games on the EV3, I used something called EV3 Basic (sadly windows only), which you can get <a href="https://github.com/c0pperdragon/EV3Basic" target="_blank" rel="noopener noreferrer">here.</a> You then connect your EV3 through a Mini USB-B cable, open the EV3 Explorer app which should be installed with EV3 Basic, and transfer the file. Now you can play EV3 games!</p>
-          <p>This guide will be updated later, when I have the time</p>
+          <p>This guide will probably be updated later if i feel like it</p>
         </details>
 
         <hr>
@@ -198,7 +197,7 @@
         <h2>JCW</h2>
         <details>
           <summary>
-            <h4>Click to Show</h4>
+            Click to Show
           </summary>
           <ul>
             <li>Requirements
@@ -224,7 +223,7 @@
         <h2>Python Programs</h2>
         <details>
           <summary>
-            <h4>Click to Show</h4>
+            Click to Show
           </summary>
           <ul>
             <li>Requirements
@@ -270,7 +269,6 @@
             </li>
           </ul>
         </details>
-        </h3>
 
       </div>
 

@@ -5,65 +5,9 @@
   <head>
 
     <title>My OCs</title>
-    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="/global.css">
+    <link rel="stylesheet" href="style.css">
     <?php include '../topbar.php'; ?>
-    <style>
-      .card {
-        border: 5px solid var(--bgcol2);
-        border-radius: 5px;
-        width: 50%;
-        margin: auto;
-        margin-bottom: 10px;
-        margin-top: 10px;
-        background-color: var(--btncol-brd)
-      }
-
-      .cardTop {
-        display: flex;
-        align-items: center;
-        justify-content: flex-start;
-      }
-
-      .card p {
-        text-align: left;
-        margin-left: 20px;
-      }
-
-      .cardTop h1, .cardTop p {
-        margin: 0;
-      }
-
-      .card li {
-        width: 90%;
-      }
-
-      .profile {
-        width: 110px;
-        margin: 10px;
-        border: none;
-      }
-
-      @media (max-width: 840px) {
-        .cardTop {
-          display: block;
-        }
-
-        .cardTop h1 {
-          margin-right: 0px;
-        }
-
-        .cardTop p {
-          text-align: center;
-        }
-
-        .card {
-          width: 80%;
-        }
-
-      }
-
-    </style>
 
   </head>
 
@@ -166,7 +110,7 @@
           <h3>About Him</h3>
           <ul>
             <li>red square with limbs</li>
-            <li>from <a href="/programmer/#mt2">MazeTest 2</a></li>
+            <li>from <a href="/programmer//#mt2">MazeTest 2</a></li>
             <li>hes chill i gues</li>
           </ul>
         </div>
@@ -332,7 +276,42 @@
       <h2>Old Object Show Characters!!</h2>
       <h3>i drew a few thumbnails of an object show i wanted to make, and i made characters for it so here they are</h3>
 
-      <p>Not yet!</p>
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/unknown.png" alt="Guitary" class="profile">
+          <div>
+            <h1>Guitary</h1>
+            <p>He/Him</p>
+          </div>
+        </div>
+
+        <div>
+          <h3>About Him</h3>
+          <ul>
+            <li>based off of <a href="https://www.long-mcquade.com/25280/Guitars/Classical-Guitars/Denver/Classical-Guitar-3-4-Size-Blue.htm" target="_blank" rel="noopener noreferrer">my guitar</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/unknown.png" alt="P" class="profile">
+          <div>
+            <h1>P</h1>
+            <p>He/Him</p>
+          </div>
+        </div>
+
+        <div>
+          <h3>About Him</h3>
+          <ul>
+            <li>supposed to be the host</li>
+            <li>based off of default youtube pfps with just a letter in them</li>
+          </ul>
+        </div>
+      </div>
+
+      <p>More coming soon when i find those papers again</p>
 
     </div>
 

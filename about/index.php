@@ -5,8 +5,8 @@
   <head>
 
     <title>About</title>
-    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="/global.css">
+    <link rel="stylesheet" href="style.css">
     <?php include '../topbar.php'; ?>
 
   </head>
@@ -40,7 +40,7 @@
         <li>i know python, HTML & CSS, Lua, TI-Basic (okay i completely forgot ti basic)</li>
         <li>i can speak english and (barely) russian, currently learning japanese, used to know (but forgot) french and spanish</li>
         <li>my birtday is june 1st!!</li>
-        <li>i have made <a href="/programmer/#thvi">around</a> <a href="/programmer/#thvi2">six*</a> <a href="/programmer/#thvi84">total</a> <a href="/programmer/#mt">cool</a> <a href="/programmer/#thv3">maze</a> <a href="/programmer/#mt2">games</a></li>
+        <li>i have made <a href="/programmer//#thvi">around</a> <a href="/programmer//#thvi2">six*</a> <a href="/programmer//#thvi84">total</a> <a href="/programmer//#mt">cool</a> <a href="/programmer//#thv3">maze</a> <a href="/programmer//#mt2">games</a></li>
       </ul></h3>
 
       <hr style="width: 40%;">
@@ -67,7 +67,7 @@
       <br>Games: SRB2, Ring Racers, Among Us, JellyCar, Classic Sonic games, UNDERTALE, DELTARUNE, DOOM, Uncanny Cat Golf, Minecraft
       <br>Animals: cat, seal
       <br>Hobbies: Programming, drawing, gaming, procrastinating
-      <br>Music: what do you think the <a href="/music">music page</a> is for</h3>
+      <br>Music: what do you think the <a href="/music/">music page</a> is for</h3>
 
     </div>
 

@@ -5,8 +5,8 @@
   <head>
 
     <title>Kris where the hell are we</title>
-    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="/global.css">
+    <link rel="stylesheet" href="style.css">
 
   </head>
 

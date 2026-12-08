@@ -8,3 +8,12 @@ body {
   --btncol-brd: var(--proj-btncol-brd);
   --btncol-hvr: var(--proj-btncol-hvr)
 }
+
+div {
+  margin: auto;
+}
+
+ul {
+  width: auto;
+  margin: auto;
+}

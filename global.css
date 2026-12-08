@@ -131,14 +131,10 @@ button > h4 {
   transition-duration: var(--transition-duration);
 }
 
-ul {
+ul, ol {
   text-align: left;
   margin: auto;
-}
-
-ol {
-  list-style-position: inside;
-  padding: 0;
+  width: 50%;
 }
 
 img {
@@ -161,7 +157,7 @@ img {
   justify-content: center;
 }
 
-p, h3 {
+p, h3, .paragraph {
   width: 60%;
   justify-content: center;
   margin-left: auto;
@@ -273,6 +269,10 @@ p, h3 {
 
   button {
     width: 80%
+  }
+
+  ul, ol {
+    width: auto;
   }
 
   .paragraph {

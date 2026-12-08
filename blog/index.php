@@ -5,8 +5,8 @@
   <head>
 
     <title>Blog</title>
-    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="/global.css">
+    <link rel="stylesheet" href="style.css">
     <?php include '../topbar.php'; ?>
 
   </head>
@@ -20,7 +20,9 @@
 
       <hr>
 
-      <h2><ol>
+      <h2>Jump to:</h2>
+
+      <ol>
         <li><a href="#1">the blog exists now</a></li>
         <li><a href="#2">update</a></li>
         <li><a href="#3">color scheme</a></li>
@@ -40,7 +42,8 @@
         <li><a href="#17">Update after like 2 months</a></li>
         <li><a href="#18">bi-montly website update</a></li>
         <li><a href="#19">NEW DOMAIN</a></li>
-      </ol></h2>
+        <li><a href="#20">Future Plans</a></li>
+      </ol>
 
       <hr>
 
@@ -118,7 +121,7 @@
           <br>but now its here!!! and you dont have to stare at the default boring web font
           <br>on another note... im making a game (for school because i wouldnt have the motivation to make the game otherwise)
           <br>its really basic right now... but i might post it on github as well as the source code for all my other games!!
-          <br>if youre wondering where the changelog is, its now on its own seperate page which you can find <a href="/changelog">here</a>
+          <br>if youre wondering where the changelog is, its now on its own seperate page which you can find <a href="/changelog/">here</a>
           <br>i decided that the color scheme of this page isnt that bad so ill leave it as it is for now
           <br>anyways thats all.. bye!!</h3>
       </div>
@@ -392,6 +395,33 @@
       </div>
 
       <hr>
+
+      <hr class="goto" id="20">
+      <div>
+        <h1>Future Plans</h1>
+        <p>8th Dec 2026 1:08 PM</p>
+        <div class="blogText">
+          <p>happy birthday to my friend!!</p>
+
+          <p>anyways back to the Plans</p>
+
+          <p>so im planning to make like a few more pages because why not
+            <br>theyre gonna be the <a href="/art">art page</a> and <a href="/photo">photography page</a>!!
+            <br>im kinda running out of colors to use for pages though so i dont know what to do about that
+            <br>i like to draw so im gonna sometimes post what i draw on here i guess
+            <br>and i also sometimes take photos of things so im gonna upload them here too
+            <br>so stay tuned for that!!
+          </p>
+
+          <p>about attempt 2... im uh currently still working on this website so the updates gonna be delayed by a while.. maybe ill start working on it around winter break?? who knows
+            <br>so i guess youll have to wait for that
+          </p>
+
+          <p>well thats all for now
+          <br>guhbye</p>
+          
+        </div>
+      </div>
 
     </div>
 

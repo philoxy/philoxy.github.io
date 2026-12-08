@@ -8,3 +8,7 @@ body {
   --btncol-brd: var(--sasq-btncol-brd);
   --btncol-hvr: var(--sasq-btncol-hvr)
 }
+
+img {
+  width: 100%;
+}

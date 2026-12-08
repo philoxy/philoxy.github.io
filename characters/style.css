@@ -8,3 +8,57 @@ body {
   --btncol-brd: var(--char-btncol-brd);
   --btncol-hvr: var(--char-btncol-hvr)
 }
+
+.card {
+  border: 5px solid var(--bgcol2);
+  border-radius: 5px;
+  width: 50%;
+  margin: auto;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  background-color: var(--btncol-brd)
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.card p {
+  text-align: left;
+  margin-left: 20px;
+}
+
+.cardTop h1, .cardTop p {
+  margin: 0;
+}
+
+.card li {
+  width: 90%;
+}
+
+.profile {
+  width: 110px;
+  margin: 10px;
+  border: none;
+}
+
+@media (max-width: 840px) {
+  .cardTop {
+    display: block;
+  }
+
+  .cardTop h1 {
+    margin-right: 0px;
+  }
+
+  .cardTop p {
+    text-align: center;
+  }
+
+  .card {
+    width: 80%;
+  }
+
+}

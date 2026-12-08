@@ -13,15 +13,15 @@
     <div class="vl mobileHide" style="height: 40px;"></div>
     <div class="mobileHide">
         <img src="/assets/icons/icon_projects.png" class="sideIcon" alt="">
-        <a href="/programmer"><h4>My Projects</h4></a>
+        <a href="/programmer/"><h4>My Projects</h4></a>
     </div>
     <div class="mobileHide">
         <img src="/assets/icons/icon_blog.png" class="sideIcon" alt="">
-        <a href="/blog"><h4>My Blog</h4></a>
+        <a href="/blog/"><h4>My Blog</h4></a>
     </div>
     <div class="mobileHide">
         <img src="/assets/icons/icon_music.png" class="sideIcon" alt="">
-        <a href="/songoftheday" style="margin-right: 5px" target="_blank" rel="noopener noreferrer"><h4>Song of the Day</h4></a>
+        <a href="/songoftheday/" style="margin-right: 5px" target="_blank" rel="noopener noreferrer"><h4>Song of the Day</h4></a>
     </div>
     </div>
 </div>

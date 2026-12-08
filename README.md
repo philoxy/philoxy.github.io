@@ -12,4 +12,4 @@ The website has many things, including a blog, a list of all my projects, server
 
 ## Changelog
 
-The changelog has been moved to <a href="https://philooxy.net/changelog">this page</a> because Im lazy and I dont want to have to update it every time
+The changelog has been moved to <a href="https://philooxy.net/changelog/">this page</a> because Im lazy and I dont want to have to update it every time
