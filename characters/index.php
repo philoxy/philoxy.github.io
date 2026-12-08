@@ -230,6 +230,7 @@
           <ul>
             <li>the evil character</li>
             <li>based off of among us hat</li>
+            <li>dislikes evil soday</li>
           </ul>
         </div>
       </div>
@@ -249,7 +250,6 @@
             <li>i have no idea why i decided this thing would be a good oc but okay i guess</li>
             <li>based off the "DIMM Door" i found in one of my pcs</li>
             <li>feels like this would be the shy character</li>
-            <li>dislikes evil soday</li>
           </ul>
         </div>
       </div>
