@@ -103,6 +103,7 @@
           <li>new song of the day wow</li>
           <li>added php for topbar</li>
           <li>new website button! (bottom of homepage)</li>
+          <li>added more characters to <a href="/characters">characters page</a></li>
         </ul></h3>
 
         <h3 style="text-align: left;">You can view the full changelog <a href="/changelog">here.</a></h3>
@@ -147,7 +148,7 @@
 
       <h1>Web Neighbours</h1>
 
-      <a href="https://tulip.philooxy.net/"><img class="fade" src="https://tulip.philooxy.net/assets/homepage/button.jpg" alt="Tulip's Website" style="width: 200px; image-rendering: pixelated; border: 0; border-radius: 0;"></a>
+      <a href="https://tulip.philooxy.net/"><img class="fade" src="/assets/badges/flowerbadge.jpg" alt="Tulip's Website" style="width: 200px; image-rendering: pixelated; border: 0; border-radius: 0;"></a>
 
       <br>
 

@@ -78,7 +78,8 @@
           <summary>
             <h4>Click to Show</h4>
           </summary>
-          <h3><ul>
+          <div>
+          <ul>
             <li>Requirements
               <ul>
                 <li>TI-83 Calculator</li>
@@ -128,7 +129,8 @@
                 </li>
               </ul>
             </li>
-          </ul></h3>
+          </ul>
+        </div>
         </details>
 
         <hr>
@@ -138,7 +140,7 @@
           <summary>
             <h4>Click to Show</h4>
           </summary>
-          <h3><ul>
+          <ul>
             <li>Requirements
               <ul>
                 <li>TI-84+CE (expensiveee)</li>
@@ -177,7 +179,7 @@
                 </li>
               </ul>
             </li>
-          </ul></h3>
+          </ul>
         </details>
 
         <hr>
@@ -187,8 +189,8 @@
           <summary>
             <h4>Click to Show</h4>
           </summary>
-          <h3>To get these games on the EV3, I used something called EV3 Basic (sadly windows only), which you can get <a href="https://github.com/c0pperdragon/EV3Basic" target="_blank" rel="noopener noreferrer">here.</a> You then connect your EV3 through a Mini USB-B cable, open the EV3 Explorer app which should be installed with EV3 Basic, and transfer the file. Now you can play EV3 games!</h3>
-          <h4>This guide will be updated later, when I have the time</h4>
+          <p>To get these games on the EV3, I used something called EV3 Basic (sadly windows only), which you can get <a href="https://github.com/c0pperdragon/EV3Basic" target="_blank" rel="noopener noreferrer">here.</a> You then connect your EV3 through a Mini USB-B cable, open the EV3 Explorer app which should be installed with EV3 Basic, and transfer the file. Now you can play EV3 games!</p>
+          <p>This guide will be updated later, when I have the time</p>
         </details>
 
         <hr>
@@ -198,7 +200,7 @@
           <summary>
             <h4>Click to Show</h4>
           </summary>
-          <h3><ul>
+          <ul>
             <li>Requirements
               <ul><a href="https://store.steampowered.com/app/1740930/JellyCar_Worlds/" target="_blank" rel="noopener noreferrer">JellyCar Worlds on Steam</a></ul>
             </li>
@@ -206,7 +208,7 @@
               <ul>
                 <li>Find the location of the game
                   <ul>
-                    <li>On Windows: C:\Users\&lt;username&gt;\AppData\LocalLow\Walaber\JellyCar Worlds\&lt;your steam id&gt;\CustomLevels\</li>
+                    <li>On Windows: <code>C:\<wbr>Users\<wbr>&lt;username&gt;\<wbr>AppData\<wbr>LocalLow\<wbr>Walaber\<wbr>JellyCar Worlds\<wbr>&lt;your steam id&gt;\<wbr>CustomLevels\</code></li>
                     <li>On Linux: ill find out later</li>
                     <li>On Mac: yeah i dont know this either i dont have a mac to test it on, mines too old</li>
                   </ul>
@@ -215,7 +217,7 @@
                 <li>Run the game, and they should appear in the custom levels menu! Congrats</li>
               </ul>
             </li>
-          </ul></h3>
+          </ul>
         </details>
         <hr>
 
@@ -224,7 +226,7 @@
           <summary>
             <h4>Click to Show</h4>
           </summary>
-          <h3><ul>
+          <ul>
             <li>Requirements
               <ul>
                 <li><a href="https://www.python.org/">Python</a></li>
@@ -266,7 +268,7 @@
                 </li>
               </ul>
             </li>
-          </ul></h3>
+          </ul>
         </details>
         </h3>
 
