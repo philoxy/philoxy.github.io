@@ -27,7 +27,7 @@
 
       <br>
 
-      <h3>all servers will be hosted on philooxy.ddns.net!</h3>
+      <h3>all servers will be hosted on philooxy.net!</h3>
 
       <h1>Online Servers</h1>
 

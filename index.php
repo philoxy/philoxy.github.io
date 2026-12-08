@@ -102,6 +102,7 @@
           <li>new blog post!!</li>
           <li>new song of the day wow</li>
           <li>added php for topbar</li>
+          <li>new website button! (bottom of homepage)</li>
         </ul></h3>
 
         <h3 style="text-align: left;">You can view the full changelog <a href="/changelog">here.</a></h3>
@@ -116,7 +117,7 @@
           <li><s>use php for the topbar</s></li>
           <li>New pages??</li>
           <li>Make website more accessible (html validation)</li>
-          <li>Draw new website button (the current one kinda sucks)</li>
+          <li><s>Draw new website button (the current one kinda sucks)</s></li>
           <li>Fix some mobile bugs</li>
         </ul></h3>
         
@@ -138,7 +139,7 @@
 
       <br>
 
-      <a href="/old"><button><h4>Old website archive</h4><img src="/assets/icons/icon_link.png" class="icon" alt=""></button></a>
+      <a href="/old"><button><h4>Original Website! (Archive)</h4><img src="/assets/icons/icon_link.png" class="icon" alt=""></button></a>
 
     </div>
 
@@ -146,7 +147,7 @@
 
       <h1>Web Neighbours</h1>
 
-      <p>Tulip's website is temporarily down! They're migrating to <a href="https://codeberg.org/lantana">codeberg</a></p>
+      <a href="https://tulip.philooxy.net/"><img class="fade" src="https://tulip.philooxy.net/assets/homepage/button.jpg" alt="Tulip's Website" style="width: 200px; image-rendering: pixelated; border: 0; border-radius: 0;"></a>
 
       <br>
 
@@ -162,7 +163,13 @@
     
     <div>
       <h2 style="text-align: center;">My Website button!</h2>
-      <a href="https://philooxy.net/"><img class="fade" src="/assets/badges/philooxybadge.png" alt="Philooxy's Epic Website" style="width: 200px; image-rendering: pixelated; border: 0; border-radius: 0;"></a>
+      <a href="https://philooxy.net/"><img src="/assets/badges/philooxybadge.png" onmouseover="this.src='/assets/badges/philooxybadge-hover.png';" onmouseout="this.src='/assets/badges/philooxybadge.png'" alt="Philooxy's Epic Website" style="width: 200px; image-rendering: pixelated; border: 0; border-radius: 0; filter: none;"></a>
+      <details>
+        <summary>
+          Button Code (if you want to embed)
+        </summary>
+        <p><mark style="background-color: black; color: white; text-shadow: none; border-radius: 3px;"><code>&lt;a href="https://philooxy.net/"&gt;&lt;imgsrc="https://philooxy.net/assets/badges/philooxybadge.png" onmouseover="this.src='https://philooxy.net/assets/badges/philooxybadge-hover.png';" onmouseout="this.src='/assets/badges/philooxybadge.png'" alt="Philooxy's Epic Website" style="width: 200px; image-rendering: pixelated;"&gt;&lt;/a&gt;</code></p></mark>
+      </details>
     </div>
     <br>
 
