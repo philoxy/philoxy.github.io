@@ -5,8 +5,8 @@
   <head>
 
     <title>Song of the Day</title>
-    <link rel="stylesheet" href="/global.css">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/global.css">
 
   </head>
 

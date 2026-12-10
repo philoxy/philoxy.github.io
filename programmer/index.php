@@ -5,9 +5,9 @@
   <head>
 
     <title>My Projects</title>
-    <link rel="stylesheet" href="/global.css">
     <link rel="stylesheet" href="style.css">
-    <?php include '../topbar.php'; ?>
+    <link rel="stylesheet" href="/global.css">
+    <?php include '../assets/phpinclude/topbar.php'; ?>
 
     
   </head>
@@ -16,15 +16,13 @@
 
     <div id="boxy">
 
-      <div>
+      <h1>My Projects</h1>
+      <h2>This is a page showing all the things I've coded!! (and some other things) br>Have fun playing!
+      <br>Check the installation guide section for how to install them</h2>
 
-        <h1>My Projects</h1>
-        <h2>This is a page showing all the things I've coded!!<br>Have fun playing!
-        <br>Check the installation guide section for how to install them</h2>
+      <hr>
 
-      </div>
-
-      <h1>Sections</h1>
+      <h2>Jump to:</h2>
 
       <div>
 
@@ -283,18 +281,18 @@
 
       <div>
 
-        <a href="/games/games_full.zip"><button><h4>All Games</h4></button></a>
-        <a href="/games/83_games/83_games.zip"><button><h4>All TI-83 Games</h4></button></a>
+        <a href="/games/games_full.zip"><button>All Games</button></a>
+        <a href="/games/83_games/83_games.zip"><button>All TI-83 Games</button></a>
 
         <br>
 
-        <a href="/games/84_games/83_games.zip"><button><h4>All TI-84 Games</h4></button></a>
-        <a href="/games/ev3_games/ev3_games.zip"><button><h4>All EV3 Games</h4></button></a>
+        <a href="/games/84_games/83_games.zip"><button>All TI-84 Games</button></a>
+        <a href="/games/ev3_games/ev3_games.zip"><button>All EV3 Games</button></a>
 
         <br>
 
-        <a href="/games/matrix_a.8Xm"><button><h4>Matrix A (needed for maze games on TI calculators)</h4></button></a>
-        <a href="/games/jcw/PhilooxysJCWLevels_newest.zip"><button><h4>Most recent JCW level bundle</h4></button></a>
+        <a href="/games/matrix_a.8Xm"><button>Matrix A (needed for maze games on TI calculators)</button></a>
+        <a href="/games/jcw/PhilooxysJCWLevels_newest.zip"><button>Most recent JCW level bundle</button></a>
 
       </div>
 
@@ -332,9 +330,9 @@
 
         <h3>Links</h3>
 
-        <a href="https://github.com/philoxy/MazeTest2/" target="_blank" rel="noopener noreferrer"><button><h4>GitHub Repo</h4></button></a>
+        <a href="https://github.com/philoxy/MazeTest2/" target="_blank" rel="noopener noreferrer"><button>GitHub Repo</button></a>
 
-        <a href="https://github.com/philoxy/MazeTest2/releases" target="_blank" rel="noopener noreferrer"><button><h4>Compiled Binaries</h4></button></a>
+        <a href="https://github.com/philoxy/MazeTest2/releases" target="_blank" rel="noopener noreferrer"><button>Compiled Binaries</button></a>
 
         <hr>
 
@@ -368,7 +366,7 @@
 
         <h3>Links</h3>
 
-        <a href="https://github.com/philoxy/PhilooxysPhishing/" target="_blank" rel="noopener noreferrer"><button><h4>GitHub Repo</h4></button></a>
+        <a href="https://github.com/philoxy/PhilooxysPhishing/" target="_blank" rel="noopener noreferrer"><button>GitHub Repo</button></a>
 
         <hr>
 
@@ -403,7 +401,7 @@
 
         <h3>Links</h3>
 
-        <a href="https://github.com/philoxy/Phlashcards/" target="_blank" rel="noopener noreferrer"><button><h4>GitHub Repo</h4></button></a>
+        <a href="https://github.com/philoxy/Phlashcards/" target="_blank" rel="noopener noreferrer"><button>GitHub Repo</button></a>
 
         <hr>
 
@@ -435,7 +433,7 @@
 
         <h3>Links</h3>
 
-        <a href="https://github.com/philoxy/Attempt2/" target="_blank" rel="noopener noreferrer"><button><h4>GitHub Repo</h4></button></a>
+        <a href="https://github.com/philoxy/Attempt2/" target="_blank" rel="noopener noreferrer"><button>GitHub Repo</button></a>
 
       </div>
 
@@ -487,8 +485,8 @@
 
         <h3>Downloads</h3>
 
-        <a href="/games/83_games/THVIv0.6.8xp"><button><h4>THVI 0.6</h4></button></a>
-        <a href="/games/83_games/THVI.8xp"><button><h4>THVI 1.0</h4></button></a>
+        <a href="/games/83_games/THVIv0.6.8xp"><button>THVI 0.6</button></a>
+        <a href="/games/83_games/THVI.8xp"><button>THVI 1.0</button></a>
 
         <hr>
 
@@ -524,7 +522,7 @@
 
         <h3>Downloads</h3>
 
-        <a href="/games/83_games/THVI2.8xp"><button><h4>THVI 2 0.1</h4></button></a>
+        <a href="/games/83_games/THVI2.8xp"><button>THVI 2 0.1</button></a>
 
         <hr>
 
@@ -550,13 +548,13 @@
 
         <h3>Downloads</h3>
 
-        <a href="/games/83_games/SVv1.8xp"><button><h4>StrViewer 1.0</h4></button></a>
-        <a href="/games/83_games/SVv1.2.8xp"><button><h4>StrViewer 1.2</h4></button></a>
+        <a href="/games/83_games/SVv1.8xp"><button>StrViewer 1.0</button></a>
+        <a href="/games/83_games/SVv1.2.8xp"><button>StrViewer 1.2</button></a>
 
         <br>
 
-        <a href="/games/83_games/SVv1.3.8xp"><button><h4>StrViewer 1.3</h4></button></a>
-        <a href="/games/83_games/STRVIEWR.8xp"><button><h4>StrViewer Latest Version</h4></button></a>
+        <a href="/games/83_games/SVv1.3.8xp"><button>StrViewer 1.3</button></a>
+        <a href="/games/83_games/STRVIEWR.8xp"><button>StrViewer Latest Version</button></a>
 
       </div>
 
@@ -592,7 +590,7 @@
 
         <h3>Downloads</h3>
 
-        <a href="/games/84_games/thvi/THVI_84.8xp"><button><h4>THVI-84 1.0</h4></button></a>
+        <a href="/games/84_games/thvi/THVI_84.8xp"><button>THVI-84 1.0</button></a>
 
         <hr>
 
@@ -654,13 +652,13 @@
 
         <h3>Downloads</h3>
 
-        <a href="/games/84_games/MAZETEST.8xp"><button><h4>MAZETEST 1.0</h4></button></a>
-        <a href="/games/84_games/mazetest_themes.zip"><button><h4>Default MAZETEST Themes</h4></button></a>
+        <a href="/games/84_games/MAZETEST.8xp"><button>MAZETEST 1.0</button></a>
+        <a href="/games/84_games/mazetest_themes.zip"><button>Default MAZETEST Themes</button></a>
 
         <br>
 
-        <a href="/games/84_games/MAZEEDIT.8xp"><button><h4>MAZETEST Maze Editor</h4></button></a>
-        <a href="/games/84_games/MAZETESTv1.1.8xp"><button><h4>MAZETEST 1.1</h4></button></a>
+        <a href="/games/84_games/MAZEEDIT.8xp"><button>MAZETEST Maze Editor</button></a>
+        <a href="/games/84_games/MAZETESTv1.1.8xp"><button>MAZETEST 1.1</button></a>
 
       <hr>
 
@@ -698,23 +696,23 @@
 
           <h3>Downloads</h3>
 
-          <a href="/games/84_games/ETGv2.8xp"><button><h4>ETG 2.0</h4></button></a>
-          <a href="/games/84_games/ETGDEBUGv2.8xp"><button><h4>ETG 2.0 (debug)</h4></button></a>
+          <a href="/games/84_games/ETGv2.8xp"><button>ETG 2.0</button></a>
+          <a href="/games/84_games/ETGDEBUGv2.8xp"><button>ETG 2.0 (debug)</button></a>
 
           <br>
 
-          <a href="/games/84_games/ETGv3.8xp"><button><h4>ETG 3.0</h4></button></a>
-          <a href="/games/84_games/ETGDEBUGv3.8xp"><button><h4>ETG 3.0 (debug)</h4></button></a>
+          <a href="/games/84_games/ETGv3.8xp"><button>ETG 3.0</button></a>
+          <a href="/games/84_games/ETGDEBUGv3.8xp"><button>ETG 3.0 (debug)</button></a>
 
           <br>
 
-          <a href="/games/84_games/ETGv3_5.8xp"><button><h4>ETG 3.5</h4></button></a>
-          <a href="/games/84_games/ETGDEBUGv3_5.8xp"><button><h4>ETG 3.5 (debug)</h4></button></a>
+          <a href="/games/84_games/ETGv3_5.8xp"><button>ETG 3.5</button></a>
+          <a href="/games/84_games/ETGDEBUGv3_5.8xp"><button>ETG 3.5 (debug)</button></a>
 
           <br>
 
-          <a href="/games/84_games/ETGv3_5_r2.8xp"><button><h4>ETG 3.5.1</h4></button></a>
-          <a href="/games/84_games/ETGDEBUGv3_5_r2.8xp"><button><h4>ETG 3.5.1 (debug)</h4></button></a>
+          <a href="/games/84_games/ETGv3_5_r2.8xp"><button>ETG 3.5.1</button></a>
+          <a href="/games/84_games/ETGDEBUGv3_5_r2.8xp"><button>ETG 3.5.1 (debug)</button></a>
 
         </div>
 
@@ -748,12 +746,12 @@
 
         <h3>Downloads</h3>
 
-        <a href="/games/ev3_games/maze_test.rbf"><button><h4>THV3 Beta 1</h4></button></a>
-        <a href="/games/83_games/thvi_blindmode.rbf"><button><h4>THV3 Beta 2</h4></button></a>
+        <a href="/games/ev3_games/maze_test.rbf"><button>THV3 Beta 1</button></a>
+        <a href="/games/83_games/thvi_blindmode.rbf"><button>THV3 Beta 2</button></a>
 
         <br>
 
-        <a href="/games/83_games/THVI.rbf"><button><h4>THV3 Full Version</h4></button></a>
+        <a href="/games/83_games/THVI.rbf"><button>THV3 Full Version</button></a>
 
       </div>
 
@@ -774,8 +772,8 @@
         <h3>Downloads</h3>
         <h3>the most recent packs have the most levels and why would you want to <s>listen to</s> download anything else /ref</h3>
 
-        <a href="/games/jcw/PhilooxysJCWLevels_2026-04-02.zip"><button><h4>PJCWL (Apr 2nd 2026)</h4></button></a>
-        <a href="/games/jcw/PhilooxysJCWLevels_2026-04-01.zip"><button><h4>PJCWL (Apr 1st 2026)</h4></button></a>
+        <a href="/games/jcw/PhilooxysJCWLevels_2026-04-02.zip"><button>PJCWL (Apr 2nd 2026)</button></a>
+        <a href="/games/jcw/PhilooxysJCWLevels_2026-04-01.zip"><button>PJCWL (Apr 1st 2026)</button></a>
 
         <h3>(by the way it stands for Philooxy's JellyCar Worlds Levels)</h3>
 

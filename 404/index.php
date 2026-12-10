@@ -5,8 +5,8 @@
   <head>
 
     <title>Kris where the hell are we</title>
-    <link rel="stylesheet" href="/global.css">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/global.css">
 
   </head>
 
@@ -18,9 +18,7 @@
       <h2>you should probably go home then</h2>
 
 
-        <a href="/">
-          <button><h4>Go back home!</h4></button>
-        </a>
+        <a href="/"><button>Go back home!</button></a>
 
       <hr style="height: 20000px; visibility: hidden">
 

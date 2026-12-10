@@ -5,9 +5,9 @@
   <head>
 
     <title>About</title>
-    <link rel="stylesheet" href="/global.css">
     <link rel="stylesheet" href="style.css">
-    <?php include '../topbar.php'; ?>
+    <link rel="stylesheet" href="/global.css">
+    <?php include '../assets/phpinclude/topbar.php'; ?>
 
   </head>
 
@@ -66,7 +66,7 @@
       <h3>Colors: cool colors like blue, purple, maybe pink
       <br>Games: SRB2, Ring Racers, Among Us, JellyCar, Classic Sonic games, UNDERTALE, DELTARUNE, DOOM, Uncanny Cat Golf, Minecraft
       <br>Animals: cat, seal
-      <br>Hobbies: Programming, drawing, gaming, procrastinating
+      <br>Hobbies: <a href="/programmer/">Programming</a>, <a href="/art/">drawing</a>, gaming, procrastinating
       <br>Music: what do you think the <a href="/music/">music page</a> is for</h3>
 
     </div>

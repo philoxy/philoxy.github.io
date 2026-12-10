@@ -5,9 +5,9 @@
   <head>
 
     <title>Philooxy's Epic Website!!!</title>
-    <link rel="stylesheet" href="/global.css">
     <link rel="stylesheet" href="style.css">
-    <?php include 'topbar.php'; ?>
+    <link rel="stylesheet" href="/global.css">
+    <?php include 'assets/phpinclude/topbar.php'; ?>
 
   </head>
 
@@ -70,23 +70,28 @@
 
     <div>
 
-      <a href="/about/"><button><h4>About</h4><img src="/assets/icons/icon_about.png" class="icon" alt=""></button></a>
-      <a href="/programmer/"><button><h4>My Projects</h4><img src="/assets/icons/icon_projects.png" class="icon" alt=""></button></a>
+      <a href="/about/"><button>About<img src="/assets/icons/icon_about.png" class="icon" alt=""></button></a>
+      <a href="/programmer/"><button>My Projects<img src="/assets/icons/icon_projects.png" class="icon" alt=""></button></a>
 
       <br>
 
-      <a href="/servers/"><button><h4>Server List</h4><img src="/assets/icons/icon_servers.png" class="icon" alt=""></button></a>
-      <a href="/blog/"><button><h4>Blog</h4><img src="/assets/icons/icon_blog.png" class="icon" alt=""></button></a>
+      <a href="/servers/"><button>Server List<img src="/assets/icons/icon_servers.png" class="icon" alt=""></button></a>
+      <a href="/blog/"><button>Blog<img src="/assets/icons/icon_blog.png" class="icon" alt=""></button></a>
 
       <br>
 
-      <a href="/sasquatch/"><button><h4>Sneaky Sasquatch</h4><img src="/assets/icons/icon_sasquatch.png" class="icon" alt=""></button></a>
-      <a href="/changelog/"><button><h4>Changelog</h4><img src="/assets/icons/icon_log.png" class="icon" alt=""></button></a>
+      <a href="/sasquatch/"><button>Sneaky Sasquatch<img src="/assets/icons/icon_sasquatch.png" class="icon" alt=""></button></a>
+      <a href="/changelog/"><button>Changelog<img src="/assets/icons/icon_log.png" class="icon" alt=""></button></a>
 
       <br>
 
-      <a href="/characters/"><button><h4>My OCs</h4><img src="/assets/icons/icon_oc.png" class="icon" alt=""></button></a>
-      <a href="/music/"><button><h4>Music I like</h4><img src="/assets/icons/icon_music.png" class="icon" alt=""></button></a>
+      <a href="/characters/"><button>My OCs<img src="/assets/icons/icon_oc.png" class="icon" alt=""></button></a>
+      <a href="/music/"><button>Music I like<img src="/assets/icons/icon_music.png" class="icon" alt=""></button></a>
+
+      <br>
+
+      <a href="/art/"><button>My Art<img src="/assets/icons/icon_art.png" class="icon" alt=""></button></a>
+      <a href="/photo/"><button>Photography<img src="/assets/icons/icon_photo.png" class="icon" alt=""></button></a>
 
     </div>
 
@@ -96,11 +101,11 @@
       <div>
 
         <h1>Latest Update</h1>
-        <h2>8th Dec 2026</h2>
+        <h2>9th Dec 2026</h2>
         <ul>
-          <li>added more characters to <a href="/characters/">characters page</a></li>
-          <li>fixed some things looking weird on mobile (installation guides)</li>
-          <li>happy birthday to my friend!!</li>
+          <li><a href="/art/">art page</a>!!</li>
+          <li>made some new icons, changed some old ones</li>
+          <li>added all the characters from the object show drawings to the <a href="/characters/#objectshow">characters page</a></li>
         </ul>
 
         <h3 style="text-align: left;">You can view the full changelog <a href="/changelog/">here.</a></h3>
@@ -128,12 +133,12 @@
 
       <h1>Other Stuff</h1>
 
-      <a href="https://youtube.com/@Philooxy/" target="_blank" rel="noopener noreferrer"><button><h4>My YouTube Channel</h4><img src="/assets/icons/icon_yt.png" class="icon" alt=""></button></a>
-      <a href="https://github.com/philoxy/" target="_blank" rel="noopener noreferrer"><button><h4>My GitHub Profile</h4><img src="/assets/icons/icon_link.png" class="icon" alt=""></button></a>
+      <a href="https://youtube.com/@Philooxy/" target="_blank" rel="noopener noreferrer"><button>My YouTube Channel</h4><img src="/assets/icons/icon_yt.png" class="icon" alt=""></button></a>
+      <a href="https://github.com/philoxy/" target="_blank" rel="noopener noreferrer"><button>My GitHub Profile</h4><img src="/assets/icons/icon_github.png" class="icon" alt=""></button></a>
 
       <br>
 
-      <a href="/old"><button><h4>Original Website! (Archive)</h4><img src="/assets/icons/icon_link.png" class="icon" alt=""></button></a>
+      <a href="/old"><button>Original Website! (Archive)</h4><img src="/assets/icons/icon_website.png" class="icon" alt=""></button></a>
 
     </div>
 
@@ -145,7 +150,7 @@
 
       <br>
 
-      <a href="https://aloe-place.straw.page" target="_blank" rel="noopener noreferrer"><button><h4>Aloe's Website</h4><img src="/assets/icons/icon_link.png" class="icon" alt=""></button></a>
+      <a href="https://aloe-place.straw.page" target="_blank" rel="noopener noreferrer"><button>Aloe's Website</h4><img src="/assets/icons/icon_website.png" class="icon" alt=""></button></a>
 
       <br>
 
@@ -157,12 +162,12 @@
     
     <div>
       <h2 style="text-align: center;">My Website button!</h2>
-      <a href="https://philooxy.net/"><img src="/assets/badges/philooxybadge.png" onmouseover="this.src='/assets/badges/philooxybadge-hover.png';" onmouseout="this.src='/assets/badges/philooxybadge.png'" alt="Philooxy's Epic Website" style="width: 200px; image-rendering: pixelated; border: 0; border-radius: 0; filter: none;"></a>
+      <a href="https://philooxy.net/"><img src="/assets/badges/philooxybadge.png" onmouseover="this.src='/assets/badges/philooxybadge-hover.png';" onmousedown="this.src='/assets/badges/philooxybadge-hover.png';" onmouseout="this.src='/assets/badges/philooxybadge.png'" alt="Philooxy's Epic Website" style="width: 200px; image-rendering: pixelated; border: 0; border-radius: 0; filter: none;"></a>
       <details>
         <summary>
           Button Code (if you want to embed)
         </summary>
-        <p><mark style="background-color: black; color: white; text-shadow: none; border-radius: 3px;"><code>&lt;a href="https://philooxy.net/"&gt;<wbr>&lt;imgsrc="https://philooxy.net/assets/badges/philooxybadge.png" onmouseover="this.src='https://philooxy.net/assets/badges/philooxybadge-hover.png';" onmouseout="this.src='/assets/badges/philooxybadge.png'" alt="Philooxy's Epic Website" style="width: 200px; image-rendering: pixelated;"&gt;<wbr>&lt;/a&gt;</code></p></mark>
+        <p><mark style="background-color: black; color: white; text-shadow: none; border-radius: 3px;"><code>&lt;a href="https://philooxy.net/"&gt;<wbr>&lt;imgsrc="https://philooxy.net/assets/badges/philooxybadge.png" onmouseover="this.src='https://philooxy.net/assets/badges/philooxybadge-hover.png';"  onmousedown="this.src='/assets/badges/philooxybadge-hover.png';" onmouseout="this.src='/assets/badges/philooxybadge.png'" alt="Philooxy's Epic Website" style="width: 200px; image-rendering: pixelated;"&gt;<wbr>&lt;/a&gt;</code></p></mark>
       </details>
     </div>
     <br>

@@ -5,9 +5,9 @@
   <head>
 
     <title>Music</title>
-    <link rel="stylesheet" href="/global.css">
     <link rel="stylesheet" href="style.css">
-    <?php include '../topbar.php'; ?>
+    <link rel="stylesheet" href="/global.css">
+    <?php include '../assets/phpinclude/topbar.php'; ?>
 
   </head>
 

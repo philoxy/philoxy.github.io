@@ -4,10 +4,10 @@
 
   <head>
 
-    <title>My photos</title>
-    <link rel="stylesheet" href="/global.css">
+    <title>Photography</title>
     <link rel="stylesheet" href="style.css">
-    <?php include '../topbar.php'; ?>
+    <link rel="stylesheet" href="/global.css">
+    <?php include '../assets/phpinclude/topbar.php'; ?>
 
   </head>
 
@@ -17,6 +17,8 @@
 
       <h1>no not yet</h1>
       <h2>ignore the broken css</h2>
+
+      <p>..is the css even broken</p>
 
     </div>
 

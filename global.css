@@ -48,8 +48,10 @@
   --mus-btncol-brd: #ee35ee;
   --mus-btncol-hvr: #cc15cc;
 
-  --art-bgcol1: #ff00ac;
-  --art-bgcol2: #d0008c;
+  --art-bgcol1: #f8c8eb;
+  --art-bgcol2: #fea3e5;
+  --art-btncol-brd: #ffdef6;
+  --art-btncol-hvr: #ffbaed;
 }
 
 :root {
@@ -82,7 +84,7 @@ hr {
   width: 60%;
 }
 
-h1, h2, h3, h4, h5, p, li, summary {
+h1, h2, h3, h4, h5, p, li, summary, button {
   text-shadow: 2px 2px 2px #000000;
   color: var(--txtcol);
 }
@@ -93,15 +95,23 @@ h4 {
   display: inline;
 }
 
-a, a > h1, a > h2, a > h3, a > h4, a > h5, a > h6, a > p, .hiddenLink {
+a, a > *, .hiddenLink {
   transition-duration: var(--transition-duration);
   color: var(--txtcol);
   text-shadow: 2px 2px 2px #000000;
 }
 
-a:hover, a:hover > h1, a:hover > h2, a:hover > h3, a:hover > h4, a:hover > h5, a:hover > h6, a:hover > p, .hiddenLink {
+a > .sideIcon, button > .icon {
+  transition-duration: var(--transition-duration);
+}
+
+a:hover, a:hover > *:not(button), .hiddenLink {
   color: #aaaaff;
   text-shadow: 2px 2px 2px #000000;
+}
+
+summary > * {
+  display: inline;
 }
 
 button {
@@ -114,21 +124,21 @@ button {
   background-color: var(--bgcol1);
   border-color: var(--btncol-brd);
   transition-duration: var(--transition-duration);
-}
-
-button:hover > h4 {
-  text-shadow: 2px 2px 2px #000000;
+  color: var(--txtcol);
+  text-shadow: none;
+  text-decoration: none;
+  font-weight: bold;
 }
 
 button:hover {
+  text-shadow: 2px 2px 2px #000000;
   background-color: var(--btncol-hvr);
+  color: var(--txtcol)
 }
 
-button > h4 {
+button:hover > .icon, a:hover > .sideIcon {
+  filter: brightness(70%);
   text-decoration: none;
-  text-shadow: none;
-  color: var(--txtcol);
-  transition-duration: var(--transition-duration);
 }
 
 ul, ol {
@@ -141,6 +151,7 @@ img {
   width: 50%;
   border: 5px solid var(--bgcol2);
   border-radius: 5px;
+  image-rendering: crisp-edges;
 }
 
 .divideSection {
@@ -215,6 +226,7 @@ p, h3, .paragraph {
   display: block;
   margin: auto;
   border: none;
+  border-radius: 0;
 }
 
 .sideIcon {
@@ -222,17 +234,25 @@ p, h3, .paragraph {
   display: inline;
   margin: auto;
   border: none;
+  border-radius: 0;
   margin-right: 5px;
+  image-rendering: smooth;
 }
 
 .vl {
-  border: 1px solid white; 
+  border: 1px solid white;
+  width: 0px;
+  height: auto;
 }
 
 .goto {
   visibility: hidden;
   top: -80px;
   position: relative;
+}
+
+.subhr {
+  width: 40%;
 }
 
 #boxy {
@@ -244,6 +264,7 @@ p, h3, .paragraph {
   margin-top: 100px;
   border: 10px solid var(--bgcol2);
   background-color: var(--bgcol1);
+  height: auto;
 }
 
 #topbar {

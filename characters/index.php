@@ -5,9 +5,9 @@
   <head>
 
     <title>My OCs</title>
-    <link rel="stylesheet" href="/global.css">
     <link rel="stylesheet" href="style.css">
-    <?php include '../topbar.php'; ?>
+    <link rel="stylesheet" href="/global.css">
+    <?php include '../assets/phpinclude/topbar.php'; ?>
 
   </head>
 
@@ -181,7 +181,7 @@
 
       <div class="card">
         <div class="cardTop">
-          <img src="/assets/ocs/unknown.png" alt="DIMM Door" class="profile">
+          <img src="/assets/ocs/dimm.png" alt="DIMM Door" class="profile">
           <div>
             <h1>DIMM Door</h1>
             <p>She/Her</p>
@@ -192,7 +192,7 @@
           <h3>About Her</h3>
           <ul>
             <li>i have no idea why i decided this thing would be a good oc but okay i guess</li>
-            <li>based off the "DIMM Door" i found in one of my pcs</li>
+            <li>based off of something similar to <a href="https://www.ebay.com/itm/177903659336">this</a>, which i found in one of my <a href="https://www.dell.com/support/product-details/en-ca/product/inspiron-27-7777-aio/overview">pcs</a></li>
             <li>feels like this would be the shy character</li>
           </ul>
         </div>
@@ -248,6 +248,7 @@
           <ul>
             <li>based off of <a href="/assets/photos/ipod.png">my first ipod</a> wowie</li>
             <li>unfortunately the screen is broken so like yeah</li>
+            <li>oh yea also this guy was in those <a href="#objectshow">object show drawings</a></li>
           </ul>
         </div>
       </div>
@@ -275,10 +276,12 @@
       <hr class="goto" id="objectshow">
       <h2>Old Object Show Characters!!</h2>
       <h3>i drew a few thumbnails of an object show i wanted to make, and i made characters for it so here they are</h3>
+      <p>also dont expect much info, as ive literally forgotten about these characters for like 3 years</p>
+      <p>i will draw their pictures later, for now you have screenshots of the <a href="/assets/art/os1.png">original</a> <a href="/assets/art/os2.png">drawings</a></p>
 
       <div class="card">
         <div class="cardTop">
-          <img src="/assets/ocs/unknown.png" alt="Guitary" class="profile">
+          <img src="/assets/ocs/guitary.png" alt="Guitary" class="profile">
           <div>
             <h1>Guitary</h1>
             <p>He/Him</p>
@@ -295,7 +298,7 @@
 
       <div class="card">
         <div class="cardTop">
-          <img src="/assets/ocs/unknown.png" alt="P" class="profile">
+          <img src="/assets/ocs/p.png" alt="P" class="profile">
           <div>
             <h1>P</h1>
             <p>He/Him</p>
@@ -305,13 +308,273 @@
         <div>
           <h3>About Him</h3>
           <ul>
-            <li>supposed to be the host</li>
+            <li>the host</li>
             <li>based off of default youtube pfps with just a letter in them</li>
+            <li>of course theyre really powerful</li>
+            <li>why does HE get the drawing huh</li>
           </ul>
         </div>
       </div>
 
-      <p>More coming soon when i find those papers again</p>
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/backslash.png" alt="Backslash" class="profile">
+          <div>
+            <h1>Backslash</h1>
+            <p>He/Him</p>
+          </div>
+        </div>
+
+        <div>
+          <h3>About Him</h3>
+          <ul>
+            <li>friends with slash</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/slash.png" alt="Slash" class="profile">
+          <div>
+            <h1>Slash</h1>
+            <p>He/Him</p>
+          </div>
+        </div>
+
+        <div>
+          <h3>About Him</h3>
+          <ul>
+            <li>friends with backslash</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/laptop.png" alt="Laptop" class="profile">
+          <div>
+            <h1>Laptop</h1>
+            <p>They/Them</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/juicebox.png" alt="Juice Box" class="profile">
+          <div>
+            <h1>Juice Box</h1>
+            <p>He/Him</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/sticker.png" alt="Sticker" class="profile">
+          <div>
+            <h1>Sticker</h1>
+            <p>He/Him</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/tire.png" alt="Tire" class="profile">
+          <div>
+            <h1>Tire</h1>
+            <p>He/Him</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/battery.png" alt="Battery" class="profile">
+          <div>
+            <h1>Battery</h1>
+            <p>He/Him</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/firehydrant.png" alt="Fire Hydrant" class="profile">
+          <div>
+            <h1>Fire Hydrant</h1>
+            <p>She/Her</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/compass.png" alt="Compass" class="profile">
+          <div>
+            <h1>Compass</h1>
+            <p>They/Them</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/satellitedish.png" alt="Satellite Dish" class="profile">
+          <div>
+            <h1>Satellite Dish</h1>
+            <p>He/Him</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/barthing.png" alt="bar thing" class="profile">
+          <div>
+            <h1>bar thing??</h1>
+            <p>They/Them</p>
+          </div>
+        </div>
+        <p>no clue what this one could be</p>
+        <p>feels like it would be something made out of glass</p>
+        <p>also the thing covering their face is just snow</p>
+        <br>
+      </div>
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/pillow.png" alt="Pillow" class="profile">
+          <div>
+            <h1>Pillow</h1>
+            <p>He/Him</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/umm.png" alt="??" class="profile">
+          <div>
+            <h1>??</h1>
+            <p>She/Her</p>
+          </div>
+        </div>
+        <p>okay what is this supposed to be</p>
+        <p>might be some kind of science equipment because i had that class at that time</p>
+        <br>
+      </div>
+
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/soap.png" alt="Soap" class="profile">
+          <div>
+            <h1>Soap</h1>
+            <p>She/Her</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/clock.png" alt="Clock" class="profile">
+          <div>
+            <h1>Clock</h1>
+            <p>They/Them</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/led.png" alt="LED" class="profile">
+          <div>
+            <h1>LED</h1>
+            <p>They/Them</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/psecretidentity.png" alt="P's Secret Identity" class="profile">
+          <div>
+            <h1>P's Secret Identity (what)</h1>
+            <p>He/Him</p>
+          </div>
+        </div>
+        <p>where the hell was i going with this</p>
+        <br>
+      </div>
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/unknowncircle1.png" alt="Unknown Circle 1" class="profile">
+          <div>
+            <h1>Unknown Circle 1</h1>
+            <p>??/??</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/unknowncircle2.png" alt="Unknown Circle 2" class="profile">
+          <div>
+            <h1>Unknown Circle 2</h1>
+            <p>??/??</p>
+          </div>
+        </div>
+        <p>potentially the same as unknown circle 1?</p>
+        <br>
+      </div>
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/unknown.png" alt="Unknown Circle 3" class="profile">
+          <div>
+            <h1>Unknown Circle 3</h1>
+            <p>??/??</p>
+          </div>
+        </div>
+        <p>forgot to screenshot sorry</p>
+        <br>
+      </div>
+
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/accordion.png" alt="Accordion" class="profile">
+          <div>
+            <h1>Radiator</h1>
+            <p>They/Them</p>
+          </div>
+        </div>
+        <div>
+          <h3>About Him</h3>
+          <ul>
+            <li>based off of my heater (something similar to <a href="https://www.amazon.ca/Delonghi-EW7707CM-Safeheat-ComforTemp-Oil-Filled/dp/B000TGDGLU">this</a>)</li>
+            <li>i think this was just a side character or something, because this is one of those drawings that didnt have a number on it and didnt look like a thumbnail or anything</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/paper.png" alt="Paper" class="profile">
+          <div>
+            <h1>Paper</h1>
+            <p>They/Them</p>
+          </div>
+        </div>
+        <p>probably just a side character</p>
+        <br>
+      </div>
+
+      <p>More coming soon!</p>
 
     </div>
 

@@ -5,9 +5,9 @@
   <head>
 
     <title>Sneaky Sasquatch</title>
-    <link rel="stylesheet" href="/global.css">
     <link rel="stylesheet" href="style.css">
-    <?php include '../topbar.php'; ?>
+    <link rel="stylesheet" href="/global.css">
+    <?php include '../assets/phpinclude/topbar.php'; ?>
 
   </head>
 
@@ -67,7 +67,7 @@
     <div>
     <h2>So what are you waiting for!?</h2>
       <a href="https://apps.apple.com/us/app/sneaky-sasquatch/id1098342019" target="_blank" rel="noopener noreferrer">
-        <button><h3 style="font-style: italic;">Buy it now!</h3></button>
+        <button style="font-style: italic; font-size: medium;">Buy it now!</button>
       </a>
     </div>
       

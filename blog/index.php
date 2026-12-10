@@ -5,9 +5,9 @@
   <head>
 
     <title>Blog</title>
-    <link rel="stylesheet" href="/global.css">
     <link rel="stylesheet" href="style.css">
-    <?php include '../topbar.php'; ?>
+    <link rel="stylesheet" href="/global.css">
+    <?php include '../assets/phpinclude/topbar.php'; ?>
 
   </head>
 
@@ -54,7 +54,6 @@
           <h3>i finally made a blog post WOW!!!!
           <br>there isnt much to say though other than that im too lazy to work on the other pages right now fghkhjgmjkyh
           <br>there will be a new about page though!!! soon...</h3>
-
       </div>
 
       <hr>
@@ -67,7 +66,6 @@
           <br>now some random things that i did recently uhhhh
           <br>i beat the first 6 cups in ring racers!! (i have no life so it took like 1 hour) im gonna try to transfer my save data to my macbook so that i can play games in class
           <br>i also found a discord terminal client called endcord thats pretty cool you should check it out</h3>
-
       </div>
 
       <hr>
@@ -78,7 +76,6 @@
           <p>14th Apr 2026</p>
           <h3>the color scheme for this page kinda sucks... im gonna change it later when i find a good color
           <br>yes thats the entire blog post</h3>
-
       </div>
 
       <hr>
@@ -88,7 +85,6 @@
           <h1>new page</h1>
           <p>15th Apr 2026</p>
           <h3>the new page exists now!!! its the about page where you can learn about the website and stuff</h3>
-
       </div>
 
       <hr>
@@ -138,7 +134,6 @@
         <br>so to avoid having to pay for it im shutting them down until i manage to find a way to limit the bandwith
         <br>theyll be back soon!!!
         </h3>
-
       </div>
 
       <hr>
@@ -156,7 +151,6 @@
         <br>or i could make it not dedicated but that would make me sad
         <br>anyways thats it for now goodbye!!
         <br><br>and yes the servers are still offline</h3>
-
       </div>
 
       <hr>
@@ -184,7 +178,6 @@
         <br>free switch for me!!!
         <br>i even ordered 2 games and theyre coming on my birthday!!!
         <br>ok.. thats all.... bye!!!!!!!!!!!</h3>
-
       </div>
 
       <hr>
@@ -232,7 +225,6 @@
         <br>yah anyways thats all for today
         <br>goodbye!!!
         </h3>
-
       </div>
 
       <hr>
@@ -293,7 +285,6 @@
         <br>well anyways im gonna go work on my game
         <br>byee
         </h3>
-
       </div>
 
       <hr>
@@ -353,7 +344,7 @@
             <br>
             <br>i recently found out about Uncanny Cat Golf and it's
           </p>
-          <img src="/assets/blog/peak.gif" style="border: none;">
+          <img src="/assets/blog/peak.gif" style="border: none;" alt="PEAK">
             <p>also the music is really good so i used one of the songs as the song of the day!!
             <br>you can find the ost <a href="https://sh2k.bandcamp.com/album/uncanny-cat-golf-original-soundtrack" target="_blank" rel="noopener noreferrer">here</a>!!
             <br>oh also you can get the game <a href="https://slappyhappy2000.itch.io/uncanny-cat-golf" target="_blank" rel="noopener noreferrer">here</a>
@@ -366,7 +357,7 @@
           </summary>
           <p>i gave up</p>
         </details>
-        </h3>
+        </div>
       </div>
 
       <hr>

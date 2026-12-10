@@ -3,8 +3,31 @@ body {
 }
 
 :root {
-  --bgcol1: var(--index-bgcol1);
-  --bgcol2: var(--index-bgcol2);
-  --btncol-brd: var(--index-btncol-brd);
-  --btncol-hvr: var(--index-btncol-hvr)
+  --bgcol1: var(--art-bgcol1);
+  --bgcol2: var(--art-bgcol2);
+  --btncol-brd: var(--art-btncol-brd);
+  --btncol-hvr: var(--art-btncol-hvr)
+}
+
+.drawing {
+  border: 5px solid var(--bgcol2);
+  border-radius: 5px;
+  width: 50%;
+  margin: auto;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  background-color: var(--btncol-brd);
+}
+
+.drawing img {
+  border: none;
+  border-radius: 0;
+  width: 90%;
+  display: inline;
+}
+
+@media (max-width: 840px) {
+  .drawing {
+    width: 90%;
+  }
 }
