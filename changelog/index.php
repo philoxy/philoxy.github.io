@@ -256,6 +256,13 @@
         <li>happy birthday to my friend!!</li>
       </ul>
 
+      <h2>10th Dec 2026</h2>
+        <ul>
+          <li>drew some portraits for some object show characters</li>
+          <li>whoops forgot to update the changelog</li>
+          <li>moved oc assets to their respective characters in the characters page</li>
+        </ul>
+
       <br id="bottom">
 
     </div>
