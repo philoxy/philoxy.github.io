@@ -241,11 +241,20 @@
 
       <h2>7th Dec 2026</h2>
         <ul>
-          <li>changed domain!!!!! YAY</li>
+        <li>changed domain!!!!! YAY</li>
           <li>new blog post!!</li>
           <li>new song of the day wow</li>
           <li>added php for topbar</li>
+          <li>new website button! (bottom of homepage)</li>
+          <li>added more characters to <a href="/characters">characters page</a></li>
         </ul>
+
+      <h2>8th Dec 2026</h2>
+      <ul>
+        <li>added more characters to <a href="/characters/">characters page</a></li>
+        <li>fixed some things looking weird on mobile (installation guides)</li>
+        <li>happy birthday to my friend!!</li>
+      </ul>
 
       <br id="bottom">
 

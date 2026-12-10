@@ -101,11 +101,11 @@
       <div>
 
         <h1>Latest Update</h1>
-        <h2>9th Dec 2026</h2>
+        <h2>10th Dec 2026</h2>
         <ul>
-          <li><a href="/art/">art page</a>!!</li>
-          <li>made some new icons, changed some old ones</li>
-          <li>added all the characters from the object show drawings to the <a href="/characters/#objectshow">characters page</a></li>
+          <li>drew some portraits for some object show characters</li>
+          <li>whoops forgot to update the changelog</li>
+          <li>moved oc assets to their respective characters in the characters page</li>
         </ul>
 
         <h3 style="text-align: left;">You can view the full changelog <a href="/changelog/">here.</a></h3>
@@ -118,6 +118,7 @@
         <ul>
           <li>New pages??</li>
           <li>Make website more accessible (html validation)</li>
+          <li>Add hovertext to various things</li>
         </ul>
         
       </div>
@@ -146,11 +147,11 @@
 
       <h1>Web Neighbours</h1>
 
-      <a href="https://tulip.philooxy.net/"><img class="fade" src="/assets/badges/flowerbadge.jpg" alt="Tulip's Website" style="width: 200px; image-rendering: pixelated; border: 0; border-radius: 0;"></a>
+      <a href="https://tulip.philooxy.net/"><img class="fade" src="/assets/badges/flowerbadge.jpg" alt="Tulip's Website" title="Tulip's Website!" style="width: 200px; image-rendering: pixelated; border: 0; border-radius: 0;"></a>
 
       <br>
 
-      <a href="https://aloe-place.straw.page" target="_blank" rel="noopener noreferrer"><button>Aloe's Website</h4><img src="/assets/icons/icon_website.png" class="icon" alt=""></button></a>
+      <a href="https://aloe-place.straw.page" target="_blank" rel="noopener noreferrer" title="Aloe's Website!"><button>Aloe's Website</h4><img src="/assets/icons/icon_website.png" class="icon" alt=""></button></a>
 
       <br>
 
@@ -162,7 +163,7 @@
     
     <div>
       <h2 style="text-align: center;">My Website button!</h2>
-      <a href="https://philooxy.net/"><img src="/assets/badges/philooxybadge.png" onmouseover="this.src='/assets/badges/philooxybadge-hover.png';" onmousedown="this.src='/assets/badges/philooxybadge-hover.png';" onmouseout="this.src='/assets/badges/philooxybadge.png'" alt="Philooxy's Epic Website" style="width: 200px; image-rendering: pixelated; border: 0; border-radius: 0; filter: none;"></a>
+      <a href="https://philooxy.net/" title="Philooxy.NET NOW!"><img src="/assets/badges/philooxybadge.png" onmouseover="this.src='/assets/badges/philooxybadge-hover.png';" onmousedown="this.src='/assets/badges/philooxybadge-hover.png';" onmouseout="this.src='/assets/badges/philooxybadge.png'" alt="Philooxy's Epic Website" style="width: 200px; image-rendering: pixelated; border: 0; border-radius: 0; filter: none;"></a>
       <details>
         <summary>
           Button Code (if you want to embed)

@@ -37,25 +37,10 @@
       <p>also, all of the art in my games and on this website is drawn by me!!</p>
 
       <div class="drawing">
-        <h2>Soday Asset</h2>
-        <img src="/assets/bg/soday_asset.png" alt="Soday Asset" style="width: 30%;">
-        <hr>
-        <p>this is also what i use to draw the background images!</p>
-      </div>
-
-      <div class="drawing">
-        <h2>Yellow Pin Asset</h2>
-        <img src="/assets/bg/yellowpin_asset.png" alt="Yellow Pin Asset" style="width: 30%;">
-        <hr>
-        <p>also used for background images</p>
-      </div>
-
-      <div class="drawing">
-        <h2>Soday Asset (Old Design)</h2>
-        <img src="/assets/art/oldsoday_asset.png" alt="Soday Asset (Old Design)" style="width: 30%;">
+        <h2>Soday (Old Design)</h2>
         <img src="/assets/art/oldsoday.png" alt="Soday (Old Design)" style="width: 30%;">
         <hr>
-        <p>i felt like making this</p>
+        <p>this asset and others can be found in the <a href="/characters/">characters page</a>!</p>
       </div>
 
       <div class="drawing">

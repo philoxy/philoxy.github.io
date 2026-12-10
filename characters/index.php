@@ -17,6 +17,7 @@
 
       <h1>My OCs!!</h1>
       <h2>where you get to see all the characters i have</h2>
+      <p>if you want to download the assets, just right click > save image as</p>
 
       <hr>
 
@@ -24,7 +25,7 @@
       <ul>
         <li><a href="#main">Main Characters</a></li>
         <li><a href="#other">Other Characters</a></li>
-        <li><a href="#objectshow">Old Object Show Characters</a></li>
+        <li><a href="#objectshow">Object Show Characters</a></li>
       </ul>
 
       <hr>
@@ -53,11 +54,17 @@
             <li>friends with yellow pin</li>
           </ul>
         </div>
+
+        <div class="cardBottom">
+          <h3>Assets</h3>
+          <img src="/assets/ocs/assets/soday.png" alt="Soday's Main Asset">
+          <img src="/assets/ocs/assets/oldsoday.png" alt="Soday's Asset (Old Design)">
+        </div>
       </div>
 
       <div class="card">
         <div class="cardTop">
-          <img src="/assets/ocs/pin.png" alt="Yellow Pin" class="profile">
+          <img src="/assets/ocs/pin.png" alt="Yellow Pin" class="profile" style="width: 127px; margin: 0px;">
           <div>
             <h1>Yellow Pin</h1>
             <p>They/Them</p>
@@ -75,11 +82,16 @@
             <li>friends with soday</li>
           </ul>
         </div>
+
+        <div class="cardBottom">
+          <h3>Assets</h3>
+          <img src="/assets/ocs/assets/yellowpin.png" alt="Yellow Pin's Asset">
+        </div>
       </div>
 
       <div class="card">
         <div class="cardTop">
-          <img src="/assets/ocs/evilsoday.png" alt="Evil Soday" class="profile">
+          <img src="/assets/ocs/evilsoday.png" alt="Evil Soday" class="profile" style="width: 127px; margin: 0px;">
           <div>
             <h1>Evil Soday</h1>
             <p>He/Him/EVIL</p>
@@ -92,7 +104,7 @@
             <li>soday but EVIL</li>
             <li>does he actually like. do anything evil</li>
             <li>generic trope where his plans always fail</li>
-            <li>dislikes blu pylon</li>
+            <li>dislikes blu pylon and sticker (evil enemies)</li>
           </ul>
         </div>
       </div>
@@ -274,7 +286,7 @@
       <hr>
 
       <hr class="goto" id="objectshow">
-      <h2>Old Object Show Characters!!</h2>
+      <h2>Object Show Characters!!</h2>
       <h3>i drew a few thumbnails of an object show i wanted to make, and i made characters for it so here they are</h3>
       <p>also dont expect much info, as ive literally forgotten about these characters for like 3 years</p>
       <p>i will draw their pictures later, for now you have screenshots of the <a href="/assets/art/os1.png">original</a> <a href="/assets/art/os2.png">drawings</a></p>
@@ -292,6 +304,7 @@
           <h3>About Him</h3>
           <ul>
             <li>based off of <a href="https://www.long-mcquade.com/25280/Guitars/Classical-Guitars/Denver/Classical-Guitar-3-4-Size-Blue.htm" target="_blank" rel="noopener noreferrer">my guitar</a></li>
+            <li>please ignore how they have 5 strings in their profile</li>
           </ul>
         </div>
       </div>
@@ -311,7 +324,7 @@
             <li>the host</li>
             <li>based off of default youtube pfps with just a letter in them</li>
             <li>of course theyre really powerful</li>
-            <li>why does HE get the drawing huh</li>
+            <li>why does HE get the first drawing huh</li>
           </ul>
         </div>
       </div>
@@ -398,6 +411,13 @@
             <p>He/Him</p>
           </div>
         </div>
+
+        <div>
+          <h3>About Him</h3>
+          <ul>
+            <li><b>very</b> energetic!!! its like theyre some kind of <a href="https://energizer.com" target="_blank" rel="noopener noreferrer">energizer</a></li>
+          </ul>
+        </div>
       </div>
 
       <div class="card">
@@ -432,16 +452,12 @@
 
       <div class="card">
         <div class="cardTop">
-          <img src="/assets/ocs/barthing.png" alt="bar thing" class="profile">
+          <img src="/assets/ocs/scoopula.png" alt="Scoopula" class="profile">
           <div>
-            <h1>bar thing??</h1>
+            <h1>Scoopula</h1>
             <p>They/Them</p>
           </div>
         </div>
-        <p>no clue what this one could be</p>
-        <p>feels like it would be something made out of glass</p>
-        <p>also the thing covering their face is just snow</p>
-        <br>
       </div>
 
       <div class="card">
@@ -458,13 +474,17 @@
         <div class="cardTop">
           <img src="/assets/ocs/umm.png" alt="??" class="profile">
           <div>
-            <h1>??</h1>
+            <h1>Florence</h1>
             <p>She/Her</p>
           </div>
         </div>
-        <p>okay what is this supposed to be</p>
-        <p>might be some kind of science equipment because i had that class at that time</p>
-        <br>
+
+        <div>
+          <h3>About Her</h3>
+          <ul>
+            <li>florence flask</li>
+          </ul>
+        </div>
       </div>
 
 
@@ -500,14 +520,12 @@
 
       <div class="card">
         <div class="cardTop">
-          <img src="/assets/ocs/psecretidentity.png" alt="P's Secret Identity" class="profile">
+          <img src="/assets/ocs/psecretidentity.png" alt="Fake P" class="profile">
           <div>
-            <h1>P's Secret Identity (what)</h1>
+            <h1>Fake P</h1>
             <p>He/Him</p>
           </div>
         </div>
-        <p>where the hell was i going with this</p>
-        <br>
       </div>
 
       <div class="card">
@@ -534,14 +552,12 @@
 
       <div class="card">
         <div class="cardTop">
-          <img src="/assets/ocs/unknown.png" alt="Unknown Circle 3" class="profile">
+          <img src="/assets/ocs/unknowncircle3.png" alt="Unknown Circle 3" class="profile">
           <div>
             <h1>Unknown Circle 3</h1>
             <p>??/??</p>
           </div>
         </div>
-        <p>forgot to screenshot sorry</p>
-        <br>
       </div>
 
 
@@ -556,8 +572,7 @@
         <div>
           <h3>About Him</h3>
           <ul>
-            <li>based off of my heater (something similar to <a href="https://www.amazon.ca/Delonghi-EW7707CM-Safeheat-ComforTemp-Oil-Filled/dp/B000TGDGLU">this</a>)</li>
-            <li>i think this was just a side character or something, because this is one of those drawings that didnt have a number on it and didnt look like a thumbnail or anything</li>
+            <li>based off of my heater (something similar to <a href="https://www.amazon.ca/Delonghi-EW7707CM-Safeheat-ComforTemp-Oil-Filled/dp/B000TGDGLU" target="_blank" rel="noopenerno referrer">this</a>)</li>
           </ul>
         </div>
       </div>
@@ -570,8 +585,6 @@
             <p>They/Them</p>
           </div>
         </div>
-        <p>probably just a side character</p>
-        <br>
       </div>
 
       <p>More coming soon!</p>

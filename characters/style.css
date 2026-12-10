@@ -37,6 +37,23 @@ body {
   text-align: left;
 }
 
+.cardBottom img {
+  width: 50px;
+  border: none;
+  border-radius: 0;
+  margin: 10px;
+}
+
+.cardBottom p {
+  text-align: center;
+  margin: auto;
+  margin-bottom: 10px;
+}
+
+.cardBottom {
+  margin: 10px;
+}
+
 .card li, .card ul {
   width: 90%;
 }
