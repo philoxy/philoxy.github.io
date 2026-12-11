@@ -63,7 +63,7 @@ body {
 }
 
 .profile {
-  width: 110px;
+  width: 130px;
   margin: 10px;
   border: none;
 }
@@ -75,10 +75,12 @@ body {
 
   .cardTop h1 {
     margin-right: 0px;
+    text-align: center;
   }
 
   .cardTop p {
     text-align: center;
+    margin-bottom: 10px;
   }
 
   .card {

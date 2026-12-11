@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
-  <meta name="viewport" content="max-width=device-width , initial-scale=1">
-
   <head>
+
+    <meta name="viewport" content="max-width=device-width , initial-scale=1">
 
     <title>Song of the Day</title>
     <link rel="stylesheet" href="style.css">

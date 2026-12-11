@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
-  <meta name="viewport" content="max-width=device-width , initial-scale=1">
-
   <head>
+
+    <meta name="viewport" content="max-width=device-width , initial-scale=1">
 
     <title>My Art</title>
     <link rel="stylesheet" href="style.css">
@@ -18,6 +18,7 @@
 
       <h1>my art!!!</h1>
       <h2>here is where i show you the things i draw</h2>
+      <p>if you cant clearly see some of the images, just right click > open in new tab</p>
 
       <hr>
 
@@ -54,6 +55,14 @@
         <img src="/assets/art/canvas2.png" alt="Random Canvas 2">
         <hr>
         <p>includes: jellycar, soday, yellow pin, cat, donnie, <a href="/assets/cat.png" class="hiddenLink">catstaring</a>, squarey</p>
+      </div>
+
+      <div class="drawing">
+        <h2>Wallpapers</h2>
+        <h3>Yellow Pin Landspace</h3>
+        <img src="/assets/art/pin_bg.png" alt="Yellow Pin Landscape">
+        <hr>
+        <p>my current desktop wallpaper!</p>
       </div>
 
       <hr>
@@ -96,11 +105,60 @@
 
       <div class="drawing">
         <h2>Object Show Drawings</h2>
-        <img src="/assets/art/os1.png" alt="Object Show Drawings, Page 1">
-        <img src="/assets/art/os2.png" alt="Object Show Drawings, Page 2">
+        <img src="/assets/art/os1.png" alt="Object Show Drawings, Page 1" style="width: 45%;">
+        <img src="/assets/art/os2.png" alt="Object Show Drawings, Page 2" style="width: 45%;">
         <hr>
         <p>oh boy i finally found these things!!</p>
         <p>you can look at all the characters in the <a href="/characters/#objectshow">characters page</a>, but there isnt that much info on them yet</p> 
+      </div>
+
+      <div class="drawing">
+        <h2>Random Doodles</h2>
+        <h3>Interactions</h3>
+        <img src="/assets/art/doodles1.png">
+        <hr>
+        <p>wait why does he have a gun</p>
+        <p>includes: juice box, laptop, sticker, tire, slash, backslash</p>
+        <hr>
+
+        <h3>Meetup</h3>
+        <img src="/assets/art/doodles2.png">
+        <hr>
+        <p>this was drawn before i remembered what scoopula or florence were</p>
+        <p>includes: scoopula, circle 2 (dropper), florence, roundy, platey (first group), blu pylon, sticker, evil soday (second group), led, battery, soap</p>
+        <hr>
+
+        <h3>Interactions</h3>
+        <img src="/assets/art/doodles3.png">
+        <hr>
+        <p>insane new lore just dropped</p>
+        <p>includes: fake P, platey, sticker, blu pylon, yellow pin, squarey, soday, P</p>
+        <hr>
+
+        <h3>Very Scarey</h3>
+        <img src="/assets/art/doodles4.png">
+        <hr>
+        <p>Why Did She Do That</p>
+        <p>includes: <a href="/assets/cat.png" class="hiddenLink">catstaring</a>, soday (old design), dimm door, blu pylon</p>
+        <hr>
+
+        <h3>Old Design</h3>
+        <img src="/assets/art/doodles5.png">
+        <hr>
+        <p>no idea how their old design evolved into the current one but okay</p>
+        <p>includes: soday, satellite dish, lighthousey, platey (part of unifnished drawing)</p>
+        <hr>
+      </div>
+
+      <div class="drawing">
+        <h2>Clay!</h2>
+        <h3>Markers</h3>
+        <img src="/assets/art/markers.png">
+        <hr>
+        <p>i was once really obsessed with this game called find the markers (i got difficulty marker!!), so i decided to make the markers out of clay!</p>
+        <p>i even made removable caps, but they dont come off anymore..</p>
+        <p>the order is red, orange, yellow, green, teal (custom), cyan, blue, evil, purple, pink, white, carpet</p>
+        <p>i mightve gotten the inspiration for evil soday from evil marker</p>
       </div>
 
       <hr>

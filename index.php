@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
-  <meta name="viewport" content="max-width=device-width , initial-scale=1">
-
   <head>
+
+    <meta name="viewport" content="max-width=device-width , initial-scale=1">
 
     <title>Philooxy's Epic Website!!!</title>
     <link rel="stylesheet" href="style.css">
@@ -106,6 +106,8 @@
           <li>drew some portraits for some object show characters</li>
           <li>whoops forgot to update the changelog</li>
           <li>moved oc assets to their respective characters in the characters page</li>
+          <li>more art in art page!!</li>
+          <li>changed character portrait size a bit</li>
         </ul>
 
         <h3 style="text-align: left;">You can view the full changelog <a href="/changelog/">here.</a></h3>

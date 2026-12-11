@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
-  <meta name="viewport" content="max-width=device-width , initial-scale=1">
-
   <head>
+
+    <meta name="viewport" content="max-width=device-width , initial-scale=1">
 
     <title>My OCs</title>
     <link rel="stylesheet" href="style.css">
@@ -105,6 +105,7 @@
             <li>does he actually like. do anything evil</li>
             <li>generic trope where his plans always fail</li>
             <li>dislikes blu pylon and sticker (evil enemies)</li>
+            <li>their straw is reversed from soday's</li>
           </ul>
         </div>
       </div>
@@ -289,7 +290,7 @@
       <h2>Object Show Characters!!</h2>
       <h3>i drew a few thumbnails of an object show i wanted to make, and i made characters for it so here they are</h3>
       <p>also dont expect much info, as ive literally forgotten about these characters for like 3 years</p>
-      <p>i will draw their pictures later, for now you have screenshots of the <a href="/assets/art/os1.png">original</a> <a href="/assets/art/os2.png">drawings</a></p>
+      <p>currently in progress of drawing all the character portraits</p>
 
       <div class="card">
         <div class="cardTop">
@@ -391,6 +392,15 @@
             <p>He/Him</p>
           </div>
         </div>
+
+        <div>
+          <h3>About Him</h3>
+          <ul>
+            <li>yet another evil character</li>
+            <li><a href="/assets/art/doodles1.png">owns a gun</a></li>
+            <li><a href="/assets/art/doodles3.png">you can detach the sticker part</a></li>
+          </ul>
+        </div>
       </div>
 
       <div class="card">
@@ -422,11 +432,18 @@
 
       <div class="card">
         <div class="cardTop">
-          <img src="/assets/ocs/firehydrant.png" alt="Fire Hydrant" class="profile">
+          <img src="/assets/ocs/fireextinguisher.png" alt="Fire Hydrant" class="profile">
           <div>
-            <h1>Fire Hydrant</h1>
+            <h1>Fire Extinguisher</h1>
             <p>She/Her</p>
           </div>
+        </div>
+
+        <div>
+          <h3>About Her</h3>
+          <ul>
+            <li>unaware of their surroundings</li>
+          </ul>
         </div>
       </div>
 
@@ -438,6 +455,14 @@
             <p>They/Them</p>
           </div>
         </div>
+
+        <div>
+          <h3>About Them</h3>
+          <ul>
+            <li>they get lost often, and them being a compass doesnt help that much because it only points north</li>
+            <li>the only character with a custom portrait frame</li>
+          </ul>
+        </div>
       </div>
 
       <div class="card">
@@ -447,6 +472,15 @@
             <h1>Satellite Dish</h1>
             <p>He/Him</p>
           </div>
+        </div>
+
+        <div>
+          <h3>About Him</h3>
+          <ul>
+            <li>joyous</li>
+            <li>doesnt care what others think about their design</li>
+            <li>can technically talk, but only through radiowaves</li>
+          </ul>
         </div>
       </div>
 
@@ -458,6 +492,13 @@
             <p>They/Them</p>
           </div>
         </div>
+
+        <div>
+          <h3>About Them</h3>
+          <ul>
+            <li>what, never heard of a scoopula before?</li>
+          </ul>
+        </div>
       </div>
 
       <div class="card">
@@ -468,11 +509,18 @@
             <p>He/Him</p>
           </div>
         </div>
+
+        <div>
+          <h3>About Him</h3>
+          <ul>
+            <li>sleepepy</li>
+          </ul>
+        </div>
       </div>
 
       <div class="card">
         <div class="cardTop">
-          <img src="/assets/ocs/umm.png" alt="??" class="profile">
+          <img src="/assets/ocs/florence.png" alt="??" class="profile">
           <div>
             <h1>Florence</h1>
             <p>She/Her</p>
@@ -482,7 +530,9 @@
         <div>
           <h3>About Her</h3>
           <ul>
-            <li>florence flask</li>
+            <li>they are a florence flask</li>
+            <li>please refrain from putting liquids inside</li>
+            <li>the original design had a ball on their head, im pretty sure thats because i had no room to put their face</li>
           </ul>
         </div>
       </div>
@@ -496,6 +546,14 @@
             <p>She/Her</p>
           </div>
         </div>
+
+        <div>
+          <h3>About Her</h3>
+          <ul>
+            <li>they can make bubbles wowie</li>
+            <li>very protective of their soapdo NOT mix it with anything</li>
+          </ul>
+        </div>
       </div>
 
       <div class="card">
@@ -505,6 +563,16 @@
             <h1>Clock</h1>
             <p>They/Them</p>
           </div>
+        </div>
+
+        <div>
+          <h3>About Them</h3>
+          <ul>
+            <li>theyre kinda just. there</li>
+            <li>not much expression</li>
+            <li>also a mute character</li>
+            <li>small, like about the size of yellow pin</li>
+          </ul>
         </div>
       </div>
 
@@ -526,37 +594,65 @@
             <p>He/Him</p>
           </div>
         </div>
-      </div>
 
-      <div class="card">
-        <div class="cardTop">
-          <img src="/assets/ocs/unknowncircle1.png" alt="Unknown Circle 1" class="profile">
-          <div>
-            <h1>Unknown Circle 1</h1>
-            <p>??/??</p>
-          </div>
+        <div>
+          <h3>About Him</h3>
+          <ul>
+            <li>Okay hear me out... this is actually just unknown circle 3</li>
+          </ul>
         </div>
       </div>
 
       <div class="card">
         <div class="cardTop">
-          <img src="/assets/ocs/unknowncircle2.png" alt="Unknown Circle 2" class="profile">
+          <img src="/assets/ocs/platey.png" alt="Platey" class="profile">
           <div>
-            <h1>Unknown Circle 2</h1>
-            <p>??/??</p>
+            <h1>Platey</h1>
+            <p>She/Her</p>
           </div>
         </div>
-        <p>potentially the same as unknown circle 1?</p>
-        <br>
+
+        <div>
+          <h3>About Her</h3>
+          <ul>
+            <li>originally an unknown character but i decided to just make them a plate</li>
+          </ul>
+        </div>
       </div>
 
       <div class="card">
         <div class="cardTop">
-          <img src="/assets/ocs/unknowncircle3.png" alt="Unknown Circle 3" class="profile">
+          <img src="/assets/ocs/dropper.png" alt="Dropper" class="profile">
           <div>
-            <h1>Unknown Circle 3</h1>
-            <p>??/??</p>
+            <h1>Dropper</h1>
+            <p>He/Him</p>
           </div>
+        </div>
+
+        <div>
+          <h3>About Him</h3>
+          <ul>
+            <li>also was an unknown character, but i decided to make them a dropper</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="cardTop">
+          <img src="/assets/ocs/roundy.png" alt="Roundy" class="profile">
+          <div>
+            <h1>Roundy</h1>
+            <p>He/Him</p>
+          </div>
+        </div>
+
+        <div>
+          <h3>About Him</h3>
+          <ul>
+            <li>was an unknown circle character, so why not make them a circle</li>
+            <li>"circly" is just too unoriginal of a name yknow</li>
+            <li>Angery</li>
+          </ul>
         </div>
       </div>
 
