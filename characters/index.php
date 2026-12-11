@@ -64,7 +64,7 @@
 
       <div class="card">
         <div class="cardTop">
-          <img src="/assets/ocs/pin.png" alt="Yellow Pin" class="profile" style="width: 127px; margin: 0px;">
+          <img src="/assets/ocs/pin.png" alt="Yellow Pin" class="profile" style="width: 150px; margin: 0px;">
           <div>
             <h1>Yellow Pin</h1>
             <p>They/Them</p>
@@ -91,7 +91,7 @@
 
       <div class="card">
         <div class="cardTop">
-          <img src="/assets/ocs/evilsoday.png" alt="Evil Soday" class="profile" style="width: 127px; margin: 0px;">
+          <img src="/assets/ocs/evilsoday.png" alt="Evil Soday" class="profile" style="width: 150px; margin: 0px;">
           <div>
             <h1>Evil Soday</h1>
             <p>He/Him/EVIL</p>
@@ -584,6 +584,13 @@
             <p>They/Them</p>
           </div>
         </div>
+
+        <div>
+          <h3>About Them</h3>
+          <ul>
+            <li>you do not understand how much they LOVE colorful lights. like dont take them downtown</li>
+          </ul>
+        </div>
       </div>
 
       <div class="card">
@@ -682,8 +689,6 @@
           </div>
         </div>
       </div>
-
-      <p>More coming soon!</p>
 
     </div>
 
