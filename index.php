@@ -41,10 +41,10 @@
 
       <h3>
       <a href="/songoftheday/" target="_blank" rel="noopener noreferrer">
-        034 - My Luxurious Summer Villa | Uncanny Cat Golf OST
+        032 - I'll Follow You for Lightyears | Uncanny Cat Golf OST
       </a>
       </h3>
-      <p>something more relaxing</p>
+      <p>what the peak</p>
 
       </div>
 
@@ -53,10 +53,10 @@
         <h1>Blog Updates</h1>
 
         <h3>Previous blog post:
-        <br><br><a href="/blog//#19">NEW DOMAIN</a></h3>
+        <br><br><a href="/blog/#20">Future Plans</a></h3>
 
         <h3>Latest blog post:
-        <br><br><a href="/blog//#20">Future Plans</a></h3>
+        <br><br><a href="/blog/#21">back to pygame</a></h3>
 
       </div>
 
@@ -105,6 +105,8 @@
         <ul>
           <li>added some assets for characters</li>
           <li>working on remaking soday asset into vector</li>
+          <li>new song of the day!</li>
+          <li>new blog post go read it or something</li>
         </ul>
 
         <h3 style="text-align: left;">You can view the full changelog <a href="/changelog/">here.</a></h3>

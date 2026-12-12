@@ -275,6 +275,8 @@
         <ul>
           <li>added some assets for characters</li>
           <li>working on remaking soday asset into vector</li>
+          <li>new song of the day!</li>
+          <li>new blog post go read it or something</li>
         </ul>
 
       <br id="bottom">

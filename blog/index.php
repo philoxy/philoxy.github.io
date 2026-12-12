@@ -43,6 +43,7 @@
         <li><a href="#18">bi-montly website update</a></li>
         <li><a href="#19">NEW DOMAIN</a></li>
         <li><a href="#20">Future Plans</a></li>
+        <li><a href="#21">back to pygame</a></li>
       </ol>
 
       <hr>
@@ -413,6 +414,21 @@
           
         </div>
       </div>
+
+      <hr>
+
+      <hr class="goto" id="21">
+      <div>
+        <h1>back to pygame</h1>
+        <p>11th Dec 2026 10:16 PM</p>
+        <div class="blogText">
+          <p>hi guysss</p>
+
+          <p>i beat uncanny cat golf world 5 today so you now get cool music</p>
+
+          <p>anyways i feel like going back to working on my game's so goodbye website for a while..</p>
+
+          <p>so cya later!!</p>
 
     </div>
 
