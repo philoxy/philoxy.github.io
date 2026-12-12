@@ -57,8 +57,11 @@
 
         <div class="cardBottom">
           <h3>Assets</h3>
-          <img src="/assets/ocs/assets/soday.png" alt="Soday's Main Asset">
+          <img src="/assets/ocs/assets/soday.png" alt="Soday's Asset">
           <img src="/assets/ocs/assets/oldsoday.png" alt="Soday's Asset (Old Design)">
+          <img src="/assets/ocs/assets/sodaynew.png" alt="Soday's Asset (New)">
+          <hr>
+          <p><a href="/assets/ocs/assets/soday.kra">Soday New Asset (.kra)</a></p>
         </div>
       </div>
 
@@ -291,6 +294,7 @@
       <h3>i drew a few thumbnails of an object show i wanted to make, and i made characters for it so here they are</h3>
       <p>also dont expect much info, as ive literally forgotten about these characters for like 3 years</p>
       <p>currently in progress of drawing all the character portraits</p>
+      <p>you can see the original drawings <a href="/art/#physical">here</a>!</p>
 
       <div class="card">
         <div class="cardTop">
@@ -595,23 +599,6 @@
 
       <div class="card">
         <div class="cardTop">
-          <img src="/assets/ocs/psecretidentity.png" alt="Fake P" class="profile">
-          <div>
-            <h1>Fake P</h1>
-            <p>He/Him</p>
-          </div>
-        </div>
-
-        <div>
-          <h3>About Him</h3>
-          <ul>
-            <li>Okay hear me out... this is actually just unknown circle 3</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="cardTop">
           <img src="/assets/ocs/platey.png" alt="Platey" class="profile">
           <div>
             <h1>Platey</h1>
@@ -659,6 +646,7 @@
             <li>was an unknown circle character, so why not make them a circle</li>
             <li>"circly" is just too unoriginal of a name yknow</li>
             <li>Angery</li>
+            <li>they have a fake p costume. for some reason</li>
           </ul>
         </div>
       </div>

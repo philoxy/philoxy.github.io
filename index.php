@@ -101,13 +101,10 @@
       <div>
 
         <h1>Latest Update</h1>
-        <h2>10th Dec 2026</h2>
+        <h2>11th Dec 2026</h2>
         <ul>
-          <li>drew some portraits for some object show characters</li>
-          <li>whoops forgot to update the changelog</li>
-          <li>moved oc assets to their respective characters in the characters page</li>
-          <li>more art in art page!!</li>
-          <li>changed character portrait size a bit</li>
+          <li>added some assets for characters</li>
+          <li>working on remaking soday asset into vector</li>
         </ul>
 
         <h3 style="text-align: left;">You can view the full changelog <a href="/changelog/">here.</a></h3>
@@ -121,6 +118,7 @@
           <li>New pages??</li>
           <li>Make website more accessible (html validation)</li>
           <li>Add hovertext to various things</li>
+          <li>make assets for all of the characters</li>
         </ul>
         
       </div>

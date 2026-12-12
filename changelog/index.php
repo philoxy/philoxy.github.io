@@ -249,12 +249,16 @@
           <li>added more characters to <a href="/characters">characters page</a></li>
         </ul>
 
+      <hr>
+
       <h2>8th Dec 2026</h2>
       <ul>
         <li>added more characters to <a href="/characters/">characters page</a></li>
         <li>fixed some things looking weird on mobile (installation guides)</li>
         <li>happy birthday to my friend!!</li>
       </ul>
+
+      <hr>
 
       <h2>10th Dec 2026</h2>
         <ul>
@@ -263,6 +267,14 @@
           <li>moved oc assets to their respective characters in the characters page</li>
           <li>more art in art page!!</li>
           <li>changed character portrait size a bit</li>
+        </ul>
+
+      <hr>
+
+      <h2>11th Dec 2026</h2>
+        <ul>
+          <li>added some assets for characters</li>
+          <li>working on remaking soday asset into vector</li>
         </ul>
 
       <br id="bottom">
