@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+  <?php include '../assets/phpinclude/metadata.php'; ?>
   <head>
 
     <meta name="viewport" content="max-width=device-width , initial-scale=1">
@@ -44,6 +45,7 @@
         <li><a href="#19">NEW DOMAIN</a></li>
         <li><a href="#20">Future Plans</a></li>
         <li><a href="#21">back to pygame</a></li>
+        <li><a href="#22">Attempt 2 - Level Editor???</a></li>
       </ol>
 
       <hr>
@@ -429,6 +431,38 @@
           <p>anyways i feel like going back to working on my game's so goodbye website for a while..</p>
 
           <p>so cya later!!</p>
+        </div>
+      </div>
+
+      <hr>
+
+      <hr class="goto" id="22">
+      <div>
+        <h1>Attempt 2 - Level Editor???</h1>
+        <p>17th Dec 2026 7:42 PM</p>
+        <div class="blogText">
+          <p>one more day until WINTER BREAK YESSSS!!!! except theres no snow. where is the snow i want my snow
+          <br>8 days until christmas and no snow???? sflklkdsfjs</p>
+          <p>anyways im working on a level editor for attempt 2!!! its going along pretty well (except for optimization)
+          <br>i only made it because uh...... why not
+          <br>anyways here have some screenshots
+          </p>
+
+          <img src="/assets/blog/attempt2editor1.png" alt="Editor Screenshot 1">
+          <img src="/assets/blog/attempt2editor2.png" alt="Editor Screenshot 2">
+
+          <p>its still a work in progress so expect bugs!!
+          <br>you can also check it out on github <a href="https://github.com/philoxy/Attempt2" target="_blank" rel="noopener noreferrer">here</a>!!
+          <br>anyways have fun with that
+          </p>
+
+          <p>unfortunately were STILL DOING WORK after the break asdfhjladskfjkdsf
+          <br>i also have a project due tomorrow that im procrastinating on that im gonna go work on now so...
+          <br>cya later!!
+          </p>
+
+        </div>
+      </div>
 
     </div>
 

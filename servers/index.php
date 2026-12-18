@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+  <?php include '../assets/phpinclude/metadata.php'; ?>
   <head>
 
     <meta name="viewport" content="max-width=device-width , initial-scale=1">

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+  <?php include '../assets/phpinclude/metadata.php'; ?>
   <head>
 
     <meta name="viewport" content="max-width=device-width , initial-scale=1">
@@ -277,6 +278,17 @@
           <li>working on remaking soday asset into vector</li>
           <li>new song of the day!</li>
           <li>new blog post go read it or something</li>
+        </ul>
+
+      <hr>
+
+      <h2>17th Dec 2026</h2>
+        <ul>
+          <li>- edited song of the day page</li>
+          <li>- new song of the day also</li>
+          <li>- new blog post about attempt 2!</li>
+          <li>- added embed i think</li>
+          <li>- fixed 404 page</li>
         </ul>
 
       <br id="bottom">

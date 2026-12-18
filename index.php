@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+  <?php include 'assets/phpinclude/metadata.php'; ?>
   <head>
 
     <meta name="viewport" content="max-width=device-width , initial-scale=1">
@@ -32,7 +33,7 @@
 
       <h2>Message of the Day</h2>
 
-      <h3>web development addiction
+      <h3>winter break here i come!!!
       </h3>
 
       <br>
@@ -41,10 +42,10 @@
 
       <h3>
       <a href="/songoftheday/" target="_blank" rel="noopener noreferrer">
-        032 - I'll Follow You for Lightyears | Uncanny Cat Golf OST
+        Surfing On A Sine Wave | Motorway
       </a>
       </h3>
-      <p>what the peak</p>
+      <p>been a while since ive listened to this album</p>
 
       </div>
 
@@ -53,10 +54,10 @@
         <h1>Blog Updates</h1>
 
         <h3>Previous blog post:
-        <br><br><a href="/blog/#20">Future Plans</a></h3>
+        <br><br><a href="/blog/#21">back to pygame</a></h3>
 
         <h3>Latest blog post:
-        <br><br><a href="/blog/#21">back to pygame</a></h3>
+        <br><br><a href="/blog/#22">Attempt 2 - Level Editor???</a></h3>
 
       </div>
 
@@ -101,12 +102,13 @@
       <div>
 
         <h1>Latest Update</h1>
-        <h2>11th Dec 2026</h2>
+        <h2>17th Dec 2026</h2>
         <ul>
-          <li>added some assets for characters</li>
-          <li>working on remaking soday asset into vector</li>
-          <li>new song of the day!</li>
-          <li>new blog post go read it or something</li>
+          <li>- edited song of the day page</li>
+          <li>- new song of the day also</li>
+          <li>- new blog post about attempt 2!</li>
+          <li>- added embed i think</li>
+          <li>- fixed 404 page</li>
         </ul>
 
         <h3 style="text-align: left;">You can view the full changelog <a href="/changelog/">here.</a></h3>

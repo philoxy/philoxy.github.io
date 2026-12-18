@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+  <?php include '../assets/phpinclude/metadata.php'; ?>
   <head>
 
     <meta name="viewport" content="max-width=device-width , initial-scale=1">
@@ -17,18 +18,21 @@
     <div id="boxy" style="margin: auto">
 
       <h2>Song of the Day</h2>
-      <a href="https://sh2k.bandcamp.com/track/032-ill-follow-you-for-lightyears" target="_blank" rel="noopener noreferrer"><h3>032 - I'll Follow You for Lightyears | Uncanny Cat Golf OST</h3></a>
-      <h5>SlappyHappy2000 (SH2K)</h5>
+      <a href="https://fearofdark.bandcamp.com/track/surfing-on-a-sine-wave" target="_blank" rel="noopener noreferrer"><h3>Surfing On A Sine Wave | Motorway</h3></a>
+      <h5>Fearofdark</h5>
 
       <audio controls autoplay="true" loop="true">
-        <source src="/assets/music/dailysong/lightyears.mp3" type="audio/mpeg">
+        <source src="/assets/music/dailysong/sine.mp3" type="audio/mpeg">
       </audio>
 
       <hr>
 
       <h3>You can keep this tab open to listen to music while you do whatever you want!!</h3>
 
-      <hr style="visibility: hidden">
+      <hr>
+
+      <h3>Want to listen to past daily songs?</h3>
+      <p>Click <a href="/assets/music/dailysong/">here</a> to listen!</p>
 
     </div>
 
