@@ -29,7 +29,7 @@
       <h3><ul>
         <li>there are almost no instances of the &lt;p&gt; tag! (the html validators are shouting at me)</li>
         <li>the sneaky sasquatch page was what the original website was</li>
-        <li>this website has a total of 10 pages (11 if you count the <a href="/404.html">404</a> page)</li>
+        <li>this website has a total of 11 pages (12 if you count the <a href="/404/index.php">404</a> page)</li>
       </ul></h3>
 
       <hr>

@@ -94,6 +94,10 @@
       <a href="/art/"><button>My Art<img src="/assets/icons/icon_art.png" class="icon" alt=""></button></a>
       <a href="/photo/"><button>Photography<img src="/assets/icons/icon_photo.png" class="icon" alt=""></button></a>
 
+      <br>
+
+      <a href="https://mc.philooxy.net/"><button>Minecraft<img src="/assets/icons/icon_mc.png" class="icon" alt=""></button></a>
+
     </div>
 
     <hr>
@@ -102,13 +106,11 @@
       <div>
 
         <h1>Latest Update</h1>
-        <h2>17th Dec 2026</h2>
+        <h2>19th Dec 2026</h2>
         <ul>
-          <li>- edited song of the day page</li>
-          <li>- new song of the day also</li>
-          <li>- new blog post about attempt 2!</li>
-          <li>- added embed i think</li>
-          <li>- fixed 404 page</li>
+          <li><a href="https://mc.philooxy.net">MINECRAFT PAGE</a></li>
+          <li>Minecraft server will be public soon!</li>
+          <li>Added Minecraft and IRC to servers page</li>
         </ul>
 
         <h3 style="text-align: left;">You can view the full changelog <a href="/changelog/">here.</a></h3>
@@ -138,12 +140,12 @@
 
       <h1>Other Stuff</h1>
 
-      <a href="https://youtube.com/@Philooxy/" target="_blank" rel="noopener noreferrer"><button>My YouTube Channel</h4><img src="/assets/icons/icon_yt.png" class="icon" alt=""></button></a>
-      <a href="https://github.com/philoxy/" target="_blank" rel="noopener noreferrer"><button>My GitHub Profile</h4><img src="/assets/icons/icon_github.png" class="icon" alt=""></button></a>
+      <a href="https://youtube.com/@Philooxy/" target="_blank" rel="noopener noreferrer"><button>My YouTube Channel<img src="/assets/icons/icon_yt.png" class="icon" alt=""></button></a>
+      <a href="https://github.com/philoxy/" target="_blank" rel="noopener noreferrer"><button>My GitHub Profile<img src="/assets/icons/icon_github.png" class="icon" alt=""></button></a>
 
       <br>
 
-      <a href="/old"><button>Original Website! (Archive)</h4><img src="/assets/icons/icon_website.png" class="icon" alt=""></button></a>
+      <a href="/old"><button>Original Website! (Archive)<img src="/assets/icons/icon_website.png" class="icon" alt=""></button></a>
 
     </div>
 

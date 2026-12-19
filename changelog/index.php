@@ -291,6 +291,15 @@
           <li>- fixed 404 page</li>
         </ul>
 
+      <hr>
+
+      <h2>19th Dec 2026</h2>
+        <ul>
+          <li><a href="https://mc.philooxy.net">MINECRAFT PAGE</a></li>
+          <li>Minecraft server will be public soon!</li>
+          <li>Added Minecraft and IRC to servers page</li>
+        </ul>
+
       <br id="bottom">
 
     </div>

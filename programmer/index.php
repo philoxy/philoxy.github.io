@@ -18,7 +18,8 @@
     <div id="boxy">
 
       <h1>My Projects</h1>
-      <h2>This is a page showing all the things I've coded!! (and some other things) br>Have fun playing!
+      <h2>This is a page showing all the things I've coded!! (and some other things)
+      <br>Have fun playing!
       <br>Check the installation guide section for how to install them</h2>
 
       <hr>
